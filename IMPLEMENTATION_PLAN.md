@@ -148,6 +148,8 @@ myogpatterns.github.io/
 
 **Done:** `assets/css/components/theme.css` created with brand color variables + legacy aliases (`--banner`, `--primary`, etc.) so existing `main.css` rules continue to work unchanged.
 
+**Scope reminder (incomplete):** Structural updates (shared header/footer/nav components, skip link, `<main id="main-content">`, component CSS/JS links, `color-scheme: light` meta) have only been applied to ~7 pages: `index.html`, `about.html`, `zpinstructions.html`, `alphaRaglan.html`, `sunhoodie.html`, `packlitevest.html`, `zerotohero.html`. Remaining pages still need the same structural treatment, including **nav inclusion on `fabrics.html`, `map.html`, and `hardware.html`** (currently excluded pages that load their own inline header/nav/footer). Do not treat Phase 1 as complete until all pages use the shared components.
+
 **🔍 Checkpoint 1.1 — Test theme before proceeding:** Open one refactored page. Verify: (a) theme.css color variables load without errors, (b) logo is legible with good contrast, (c) no flash of un-themed content on load. Dark-mode toggle is deferred — do not test switching. Do not proceed to 5.2 until this passes.
 
 ### 5.2 Header / Footer / Nav as isolated components
