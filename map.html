@@ -5,7 +5,8 @@
 
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
     <title>LearnMYOG Map</title>
     <meta name="description" content="LearnMYOG suppliers around the globe: fabric and hardware resources for DIY outdoor backpacks and apparel.">
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
@@ -15,13 +16,16 @@
 
     <link rel="stylesheet" href="assets/css/main.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/components/theme.css" />
+    <link rel="stylesheet" href="assets/css/components/header.css" />
+    <link rel="stylesheet" href="assets/css/components/nav.css" />
+    <link rel="stylesheet" href="assets/css/components/footer.css" />
 
     <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
     <script defer src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
-    <script defer src="assets/js/colorswitcher.js"></script>
-    <script defer src="assets/js/header.js" type="text/javascript"></script>
-    <script defer src="assets/js/nav.js" type="text/javascript"></script>
-    <script defer src="assets/js/footer.js" type="text/javascript"></script>
+    <script defer src="assets/js/components/header.js" type="text/javascript"></script>
+    <script defer src="assets/js/components/nav.js" type="text/javascript"></script>
+    <script defer src="assets/js/components/footer.js" type="text/javascript"></script>
     
     <link defer rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" integrity="sha256-kLaT2GOSpHechhsozzB+flnD+zUyjE2LlfWPgU04xyI=" crossorigin=""/>
     <script defer src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js" integrity="sha256-WBkoXOwTeyKclOHuWtc+i2uENFpDZ9YPdf5Hf+D7ewM=" crossorigin=""></script>
@@ -37,6 +41,7 @@
 		<!-- Global site tag (gtag.js) - Google Analytics GA4 -->
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <!-- Wrapper -->
     <div id="wrapper" class="divided">
 
@@ -49,7 +54,7 @@
         </div>
 
         <!-- Main -->
-        <section id="main" class="wrapper style1 align-center" role="main">
+        <main id="main-content" class="wrapper style1 align-center" role="main">
             <div class="inner">
                 <h1 style="display:none">MYOG Suppliers</h1>
                 <!-- map.js insert -->
@@ -59,7 +64,7 @@
                 <ul id="store-shelf" class="align-left">
                 </ul>
             </div>
-        </section>
+        </main>
         <!-- Footer -->
             
     </div>
