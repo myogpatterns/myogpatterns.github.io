@@ -65,34 +65,33 @@ function truncateString(str, num) {
 */
 var filters = {};
 // group class selectors from buttons
-$('.filters').on('click', '.button', function( event ) {
-    var $button = $( event.currentTarget );
-    // get group key
-    var $buttonGroup = $button.parents('.button-group');
-    var filterGroup = $buttonGroup.attr('data-filter-group');
-    // set filter for group
-    filters[ filterGroup ] = $button.attr('data-filter');
-    // combine filters
-    var filterValue = concatValues( filters );
-    // console.log( filterValue )
-    // set filter
-    filterElements( filterValue )
+document.querySelector('.filters').addEventListener('click', function(event) {
+    if (!event.target.classList.contains('button')) return;
+    const button = event.currentTarget;
+    const buttonGroup = button.closest('.button-group');
+    const filterGroup = buttonGroup.getAttribute('data-filter-group');
+    filters[filterGroup] = button.getAttribute('data-filter');
+    const filterValue = concatValues(filters);
+    filterElements(filterValue);
 });
-// change is-checked class on buttons
-$('.button-group').each( function( i, buttonGroup ) {
-    var $buttonGroup = $( buttonGroup );
-    $buttonGroup.on( 'click', 'button', function( event ) {
-        $buttonGroup.find('.is-checked').removeClass('is-checked primary');
-        var $button = $( event.currentTarget );
-        $button.addClass('is-checked primary');
+
+document.querySelectorAll('.button-group').forEach(function(buttonGroup) {
+    buttonGroup.addEventListener('click', function(event) {
+        if (!event.target.classList.contains('button')) return;
+        buttonGroup.querySelector('.is-checked').classList.remove('is-checked', 'primary');
+        event.currentTarget.classList.add('is-checked', 'primary');
     });
 });
-// flatten object by concatting values
-function concatValues( obj ) {
-    var value = '';
-    for ( var prop in obj ) {
-      value += obj[ prop ];
+
+function filterElements(filterclasses) {
+    if (filterclasses.length < 1) {
+        document.querySelectorAll('.card').forEach(card => card.style.display = '');
+    } else {
+        document.querySelectorAll('.card').forEach(card => card.style.display = 'none');
+        const elements = document.querySelectorAll(filterclasses);
+        elements.forEach(el => el.style.display = '');
     }
+}
     return value;
 }
 // flatten object by joining values
@@ -104,16 +103,5 @@ function joinString( obj ) {
     }
     value = list.join(" ");
     return value;
-}
-// show/hide elements
-function filterElements ( filterclasses ) {
-    if (filterclasses.length < 1) {
-        $('.card').show()
-    }
-    else {
-        $('.card').hide()
-        const elements = $(filterclasses);
-        $(elements).show();
-    }
 }
 

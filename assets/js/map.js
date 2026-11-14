@@ -51,11 +51,11 @@ function drawMarkers( data ) {
         }).addTo(map)
         .bindPopup(`<a href="${marker.website}" target="_blank">${star + " " + marker.name}</a>`)
 
-        const stores = $('ul#store-shelf');
+        const stores = document.querySelector('ul#store-shelf');
         let store = document.createElement('li');
         store.className = 'no-deco';
         store.innerHTML = `${marker.flag} <a href="${marker.website}" target="_blank">${marker.name + " " + star}</a>`
-        stores.append(store)
+        stores.appendChild(store)
     });
 }
 
