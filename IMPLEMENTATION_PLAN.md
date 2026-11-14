@@ -140,100 +140,15 @@ myogpatterns.github.io/
 
 ## 5. Phase 1 — Foundation & Shared Components (lowest risk, no jQuery removal yet)
 
-**Objective:** Extract reusable UI into isolated components with their own CSS; set up color theme + dark mode; keep jQuery loaded during this phase so nothing breaks.
+### 5.1 Color theme + dark mode (P1 — dark mode deferred)
 
-### 5.1 Color theme + dark mode (P1)
-Replace `colorswitcher.js` randomizer with a deterministic brand theme from your existing palette, with dark mode. Primary = dark purple (`--learnmyog-purple: #3d3846`) maintained as brand anchor.
+**Objective:** Extract reusable UI into isolated components with their own CSS; set up color theme; keep jQuery loaded during this phase so nothing breaks.
 
-Create `assets/css/components/theme.css`:
-```css
-:root {
-  /* Brand guideline — dark purple primary */
-  --color-brand: #3d3846;
-  --color-brand-dark: #312744;
-  --color-brand-text: #ffffff;
+**Note:** Dark-mode switching has been deferred. `assets/js/components/theme.js` (the dark-mode toggle) and the theme-toggle button in `header.js` were removed; CSS color variables are retained in `assets/css/components/theme.css` for future theming. The `<meta name="color-scheme">` on modernized pages is set to `light` only.
 
-  /* LearnMYOG palette (from existing :root) */
-  --color-prussian-blue: #133653;
-  --color-green-mountain: #2a3d37;
-  --color-bright-navy-blue: #1874dd;
-  --color-viridian-green: #019aa5;
-  --color-sunglow: #ffcc37;
-  --color-pearly-purple: #b063aa;
-  --color-magenta-dye: #d0046f;
-  --color-silver-bullet: #c2c1c2;
-  --color-barn-red: #4e0d0f;
-  --color-army-olive: #433818;
-  --color-key-lime: #c5d929;
-  --color-blue-wave: #375466;
-  --color-avocado: #696f31;
-  --color-bronze: #936621;
+**Done:** `assets/css/components/theme.css` created with brand color variables + legacy aliases (`--banner`, `--primary`, etc.) so existing `main.css` rules continue to work unchanged.
 
-  /* Semantic tokens */
-  --color-surface: #ffffff;
-  --color-surface-invert: #0a0a0a;
-  --color-text: #000000;
-  --color-text-invert: #f0f0f0;
-  --color-border: rgba(0,0,0,0.2);
-
-  color-scheme: light dark;
-}
-
-/* Dark mode — respect system, allow override via .theme-dark class */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-surface: #0a0a0a;
-    --color-text: #f0f0f0;
-    --color-border: rgba(255,255,255,0.15);
-  }
-}
-.theme-dark {
-  --color-surface: #0a0a0a;
-  --color-text: #f0f0f0;
-  --color-border: rgba(255,255,255,0.15);
-  color-scheme: dark;
-}
-```
-
-Create `assets/js/components/theme.js`:
-```js
-const STORAGE_KEY = 'learnmyog-theme';
-const root = document.documentElement;
-const toggle = document.querySelector('[data-theme-toggle]');
-
-function apply(theme) {
-  if (theme === 'dark') {
-    root.classList.add('theme-dark');
-    root.setAttribute('data-theme', 'dark');
-  } else if (theme === 'light') {
-    root.classList.remove('theme-dark');
-    root.setAttribute('data-theme', 'light');
-  } else {
-    // system — remove override, let color-scheme/prefers-color-scheme handle it
-    root.removeAttribute('data-theme');
-    root.classList.remove('theme-dark');
-  }
-}
-
-function init() {
-  const stored = localStorage.getItem(STORAGE_KEY);
-  if (stored === 'dark' || stored === 'light') {
-    apply(stored);
-  }
-  // system default handled by CSS prefers-color-scheme; no JS needed
-  toggle?.addEventListener('click', () => {
-    const current = root.getAttribute('data-theme');
-    const next = current === 'dark' ? 'light' : current === 'light' ? 'system' : 'dark';
-    localStorage.setItem(STORAGE_KEY, next === 'system' ? '' : next);
-    apply(next);
-  });
-}
-init();
-```
-
-Add `<meta name="color-scheme" content="light dark">` to every refactored page `<head>` (prevents FOUC per dark-mode guide).
-
-**🔍 Checkpoint 1.1 — Test theme before proceeding:** Open one refactored page. Verify: (a) dark-mode toggle switches between light/dark and persists on reload, (b) logo is legible with good contrast in both modes, (c) no flash of un-themed content on load. Do not proceed to 5.2 until this passes.
+**🔍 Checkpoint 1.1 — Test theme before proceeding:** Open one refactored page. Verify: (a) theme.css color variables load without errors, (b) logo is legible with good contrast, (c) no flash of un-themed content on load. Dark-mode toggle is deferred — do not test switching. Do not proceed to 5.2 until this passes.
 
 ### 5.2 Header / Footer / Nav as isolated components
 Keep `header.js`, `footer.js`, `nav.js` as custom elements but strip jQuery dependency (none currently). Move inline `<style>` out of `footer.js` into `assets/css/components/footer.css`. Each component CSS isolated:
@@ -327,7 +242,7 @@ CSS (`lightbox.css`): isolated, full-screen dialog, `::backdrop`, image max-widt
 
 **🔍 Checkpoint 2.1 — Test lightbox before proceeding:** Open a page with a lightbox-enabled image. Verify: (a) clicking image opens `<dialog>` modal, (b) image and caption display correctly, (c) `Esc` closes the dialog, (d) long captions wrap without overflowing. Do not proceed to 6.3 until this passes.
 
-### 6.3 Calculator rewrite (`assets/js/pages/zipsack.js`)
+### 6.3 Calculator rewrite (`assets/js/zipsack.js`)
 Remove dependency on `util.js` (`getNumberFromField`, `setCalculatedValues`, `calculatorSetup`). Vanilla:
 - Read inputs by `id`, parse floats, compute, write to `<span class="patternWidth">` etc. via `textContent`.
 - Add `aria-live="polite"` to output spans so screen readers are notified when values change (accessibility guide / live regions).
@@ -335,6 +250,8 @@ Remove dependency on `util.js` (`getNumberFromField`, `setCalculatedValues`, `ca
 - Form `action="#"` → prevent default or remove action; client-side only.
 
 **🔍 Checkpoint 2.2 — Test calculator before proceeding:** Open `zpinstructions.html`. Verify: (a) calculator computes pattern dimensions correctly for both metric and imperial, (b) output spans update with `aria-live="polite"` (screen reader announcement), (c) "Measurement Units" label is properly associated with inputs. Do not proceed to page rewrites until this passes.
+
+> **Note (multi-instance output updates):** The calculator writes to `<span class="patternWidth">`, `<span class="patternHeight">`, `<span class="halfBottomHeight">`, etc. These classes appear multiple times on `zpinstructions.html` — once in the generator results block (near `#zipPouchMaterials`) and again inside `#zipPouchMaterials` itself (e.g. `patternWidth`/`patternHeight` spans in the Materials section). `zipsack.js` must update ALL elements matching each class name (`document.querySelectorAll('.' + name)`), not just the first (`document.querySelector`), or the `#zipPouchMaterials` variables will not update. Other `guides/` pages with similar calculator/output patterns should follow the same multi-instance update approach when rewritten.
 
 ### 6.5 Map page (`map.js` vanilla rewrite)
 `map.js` uses jQuery only at line 54: `const stores = $('ul#store-shelf');` and line 58: `stores.append(store)`. Replace with:

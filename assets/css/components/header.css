@@ -1,0 +1,5 @@
+/* Header / banner — logo area */
+.banner.style4 .logo {
+    color: var(--color-brand-text, #ffffff);
+    border-color: var(--color-brand-text, #ffffff);
+}

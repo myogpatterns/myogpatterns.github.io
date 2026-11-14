@@ -1,0 +1,78 @@
+/* LearnMYOG theme tokens — color variables retained; dark-mode switching removed */
+/* Brand anchor: dark purple, preserved as brand anchor */
+:root {
+  /* Brand */
+  --color-brand: #3d3846;
+  --color-brand-dark: #312744;
+  --color-brand-text: #ffffff;
+
+  /* LearnMYOG palette (existing values preserved) */
+  --color-prussian-blue: #133653;
+  --color-green-mountain: #2a3d37;
+  --color-bright-navy-blue: #1874dd;
+  --color-viridian-green: #019aa5;
+  --color-sunglow: #ffcc37;
+  --color-pearly-purple: #b063aa;
+  --color-magenta-dye: #d0046f;
+  --color-silver-bullet: #c2c1c2;
+  --color-barn-red: #4e0d0f;
+  --color-army-olive: #433818;
+  --color-key-lime: #c5d929;
+  --color-blue-wave: #375466;
+  --color-avocado: #696f31;
+  --color-bronze: #936621;
+
+  /* Semantic component colors (configurable per component) */
+  --color-nav: var(--color-viridian-green);
+  --color-spotlight: var(--color-nav);
+  --color-nav-active-bg: #ffffff;
+
+  /* Legacy aliases — kept so existing main.css rules continue to work unchanged */
+  --learnmyog-purple: #3d3846ff;
+  --dark-purple: #312744ff;
+  --banner: var(--color-brand);
+  --spotlight: var(--color-spotlight);
+  --primary: var(--color-brand);
+  --primary-shadow: rgba(49, 39, 68, 0.2);
+  --overlay: var(--color-brand);
+  --footer-invert: rgba(32, 28, 38, 1);
+  --story-teal: rgb(71, 211, 229);
+  --darkerprimary: rgb(30, 189, 209);
+  --banneraccent: rgb(99, 121, 119);
+
+  color-scheme: light;
+}
+
+/* Skip link — revealed on keyboard focus (accessibility P0, non-theme-specific) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip-link:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 0.5rem 0.75rem;
+  background: var(--color-brand);
+  color: var(--color-brand-text);
+  z-index: 10000;
+  font-family: "Source Sans Pro", Helvetica, sans-serif;
+}
+
+/* Nav colors — configured in theme.css.
+   Default link text is white (works on dark banner/spotlight backgrounds);
+   hover and active use --color-brand (dark purple). */
+#nav a {
+    color: #ffffff;
+}
+#nav li:hover > a,
+#nav li.active > a {
+    color: var(--color-brand);
+}
+#nav li.active {
+    background-color: var(--color-nav-active-bg);
+}

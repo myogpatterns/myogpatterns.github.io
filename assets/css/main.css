@@ -11,38 +11,16 @@
 */
 
 :root {
-		
-	/* Challenge Colors */
-	--learnmyog-purple: #3d3846ff;
-	--dark-purple: #312744ff;
-	--prussian-blue: #133653ff;
-	--green-mountain: #2a3d37ff;
-	--bright-navy-blue: #1874ddff;
-	--viridian-green: #019aa5ff;
-	--sunglow: #ffcc37ff;
-	--pearly-purple: #b063aaff;
-	--magenta-dye: #d0046fff;
-	--silver-bullet: #c2c1c2ff;
-	--barn-red: #4e0d0fff;
-	--army-olive: #433818ff;
-	--key-lime: #c5d929ff;
-	--blue-wave: #375466ff;
-	--avocado: #696f31ff;
-	--bronze: #936621;
-
-	/* Original Html5 colors */
-	--story-teal: rgb(71, 211, 229);
-	--darkerprimary: rgb(30, 189, 209); /*used for button.primary:active */
-	--banneraccent: rgb(99, 121, 119); /*paired with original sewing banner*/
-	
-	/* Variable Colors */
-	--banner: var(--learnmyog-purple); 		/* changes with colorswitcher.js */
-	--spotlight: var(--silver-bullet);						/* was #bbb changes with colorswitcher.js */
-	--primary: var(--banner);  		/*link and button hover color */
-	--primary-shadow: rgba(49,39,68,0.2); 
-	--discount: rgba(71, 211, 229, .2);
-	--overlay: var(--primary);  /* changes with colorswitcher.js */
-	--footer-invert: rgba(32, 28, 38, 1);
+	/* Color tokens are defined once in assets/css/components/theme.css
+	   (--color-* palette plus --color-nav / --color-spotlight semantic tokens).
+	   This block keeps only the semantic aliases main.css actually uses,
+	   with fallbacks for pages that load main.css without theme.css. */
+	--banner: var(--color-nav, #3d3846);
+	--spotlight: var(--color-spotlight, #c2c1c2);
+	--primary: var(--color-nav, #3d3846); /* link and button hover color */
+	--primary-shadow: rgba(49, 39, 68, 0.2);
+	--overlay: var(--color-nav, #3d3846);
+	--discount: rgba(71, 211, 229, 0.2);
 }
 
 html, body, div, span, applet, object,
@@ -85,16 +63,12 @@ blockquote, q {
 		content: none;
 	}
 
-table {
-	border-collapse: collapse;
-	border-spacing: 0;
-}
+	table {
+		border-collapse: collapse;
+		border-spacing: 0;
+	}
 
-body {
-	-webkit-text-size-adjust: none;
-}
-
-mark {
+	mark {
 	background-color: transparent;
 	color: inherit;
 }
@@ -104,22 +78,11 @@ input::-moz-focus-inner {
 	padding: 0;
 }
 
-input, select, textarea {
-	-moz-appearance: none;
-	-webkit-appearance: none;
-	-ms-appearance: none;
-	appearance: none;
-}
+	input, select, textarea {
+		appearance: none;
+	}
 
 /* Basic */
-
-	@-ms-viewport {
-		width: device-width;
-	}
-
-	body {
-		-ms-overflow-style: scrollbar;
-	}
 
 	@media screen and (max-width: 480px) {
 
@@ -142,13 +105,7 @@ input, select, textarea {
 	}
 
 		body.is-preload *, body.is-preload *:before, body.is-preload *:after {
-			-moz-animation: none !important;
-			-webkit-animation: none !important;
-			-ms-animation: none !important;
 			animation: none !important;
-			-moz-transition: none !important;
-			-webkit-transition: none !important;
-			-ms-transition: none !important;
 			transition: none !important;
 		}
 
@@ -202,13 +159,10 @@ input, select, textarea {
 		line-height: 1.65;
 	}
 
-	a {
-		-moz-transition: color 0.2s ease-in-out;
-		-webkit-transition: color 0.2s ease-in-out;
-		-ms-transition: color 0.2s ease-in-out;
-		transition: color 0.2s ease-in-out;
-		text-decoration: underline;
-	}
+		a {
+			transition: color 0.2s ease-in-out;
+			text-decoration: underline;
+		}
 
 		a:hover {
 			text-decoration: none;
@@ -318,9 +272,8 @@ input, select, textarea {
 		padding: 0.25rem 0.325rem;
 	}
 
-	pre {
-		-webkit-overflow-scrolling: touch;
-		font-family: "Courier New", monospace;
+		pre {
+			font-family: "Courier New", monospace;
 		font-size: 0.9em;
 		margin: 0 0 2rem 0;
 	}
@@ -2157,7 +2110,7 @@ input, select, textarea {
 	}
 
 /* Nav */
-	.spotlight-color {background-color: var(--spotlight) !important; color: white !important;}
+	.spotlight-color {background-color: var(--color-spotlight); color: white;}
 
 	#nav ul {
 		display: flex;
@@ -2193,19 +2146,7 @@ input, select, textarea {
 	#nav li:hover {
 		color: black;
 		background-color: rgba(255,255,255,0.25);
-		-webkit-transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
 		transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
-	}
-
-	#nav li:hover > a {
-		color: var(--primary);
-	}
-
-	#nav li.active {
-		background-color: white;
-	}
-	#nav li.active > a {
-		color: var(--primary);
 	}
 
 	@media screen and (max-width: 768px) {
@@ -2240,13 +2181,7 @@ input, select, textarea {
 	input[type="button"],
 	button,
 	.button {
-		-moz-appearance: none;
-		-webkit-appearance: none;
-		-ms-appearance: none;
 		appearance: none;
-		-moz-transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
-		-webkit-transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
-		-ms-transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
 		transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
 		border: 0;
 		cursor: pointer;
@@ -2335,7 +2270,7 @@ input, select, textarea {
 	.button {
 		background-color: transparent;
 		box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.2);
-		color: #000000 !important;
+		color: #000000;
 	}
 
 		input[type="submit"]:hover,
@@ -2344,7 +2279,7 @@ input, select, textarea {
 		button:hover,
 		.button:hover {
 			box-shadow: inset 0 0 0 1px var(--primary);
-			color: var(--primary) !important;
+			color: var(--primary);
 		}
 
 		input[type="submit"]:active,
@@ -2354,7 +2289,7 @@ input, select, textarea {
 		.button:active {
 			background-color: var(--primary-shadow);
 			box-shadow: inset 0 0 0 1px var(--primary);
-			color: var(--primary) !important;
+			color: var(--primary);
 		}
 
 		input[type="submit"].primary,
@@ -2364,7 +2299,7 @@ input, select, textarea {
 		.button.primary {
 			background-color: #000000;
 			box-shadow: none;
-			color: #ffffff !important;
+			color: #ffffff;
 		}
 
 			input[type="submit"].primary:hover,
@@ -2542,9 +2477,6 @@ input, select, textarea {
 	input[type="url"],
 	select,
 	textarea {
-		-moz-appearance: none;
-		-webkit-appearance: none;
-		-ms-appearance: none;
 		appearance: none;
 		background-color: transparent;
 		border-radius: 4px;
@@ -2604,9 +2536,6 @@ input, select, textarea {
 
 	input[type="checkbox"],
 	input[type="radio"] {
-		-moz-appearance: none;
-		-webkit-appearance: none;
-		-ms-appearance: none;
 		appearance: none;
 		display: block;
 		float: left;
@@ -2779,8 +2708,6 @@ input, select, textarea {
 	}
 
 		.icon:before {
-			-moz-osx-font-smoothing: grayscale;
-			-webkit-font-smoothing: antialiased;
 			display: inline-block;
 			font-style: normal;
 			font-variant: normal;
@@ -2824,12 +2751,9 @@ input, select, textarea {
 				font-size: 1.25rem;
 			}
 
-	a.icon.style2:before {
-		-moz-transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
-		-webkit-transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
-		-ms-transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
-		transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
-	}
+		a.icon.style2:before {
+			transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
+		}
 
 	.icon.style2:before {
 		box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.2);
@@ -3368,7 +3292,6 @@ input, select, textarea {
 /* Table */
 
 	.table-wrapper {
-		-webkit-overflow-scrolling: touch;
 		margin: 0 0 2rem 0;
 		overflow-x: auto;
 	}
@@ -8608,7 +8531,7 @@ input, select, textarea {
 	bottom: calc(100% - 1em);
 	left: calc(100% / 2 + 2.5em);
 	color: #eeeeee;
-	background-color: var(--magenta-dye); 
+	background-color: var(--color-magenta-dye); 
 	border: 2px solid white;
 	border-radius: .5rem;
 	display: flex;
@@ -8750,7 +8673,7 @@ input, select, textarea {
 	}
 
 		#wrapper > .invert {
-			background-color: #000000;
+			/*background-color: #000000;*/
 			color: #ffffff;
 		}
 
