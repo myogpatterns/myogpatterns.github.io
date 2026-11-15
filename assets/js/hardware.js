@@ -67,11 +67,11 @@ var filters = {};
 // group class selectors from buttons
 document.querySelector('.filters').addEventListener('click', function(event) {
     if (!event.target.classList.contains('button')) return;
-    const button = event.currentTarget;
+    const button = event.target;
     const buttonGroup = button.closest('.button-group');
     const filterGroup = buttonGroup.getAttribute('data-filter-group');
     filters[filterGroup] = button.getAttribute('data-filter');
-    const filterValue = concatValues(filters);
+    const filterValue = joinString(filters);
     filterElements(filterValue);
 });
 
@@ -79,7 +79,7 @@ document.querySelectorAll('.button-group').forEach(function(buttonGroup) {
     buttonGroup.addEventListener('click', function(event) {
         if (!event.target.classList.contains('button')) return;
         buttonGroup.querySelector('.is-checked').classList.remove('is-checked', 'primary');
-        event.currentTarget.classList.add('is-checked', 'primary');
+        event.target.classList.add('is-checked', 'primary');
     });
 });
 
@@ -92,8 +92,6 @@ function filterElements(filterclasses) {
         elements.forEach(el => el.style.display = '');
     }
 }
-    return value;
-}
 // flatten object by joining values
 function joinString( obj ) {
     var value = '';
@@ -101,7 +99,7 @@ function joinString( obj ) {
     for ( var prop in obj ) {
         list.push( obj[prop] )
     }
-    value = list.join(" ");
+    value = list.join("");
     return value;
 }
 

@@ -2,11 +2,21 @@
 *.svg
 .DS_Store
 
-### Skills - tracked in private repo ###
-.agents/skills*
-.agents/skills/analysis*
-.agents/skills/data*
+### Agents / local dev tooling (private, not public) ###
+.agents/
 .kilo
+
+### Node.js / Playwright QA ###
+# dependencies
+node_modules/
+# lockfile (generated; private package)
+package-lock.json
+# Playwright artifacts
+playwright/.cache/
+test-results/
+playwright-report/
+trace/
+blob-report/
 
 # Created by https://www.gitignore.io/api/git,windows,notepadpp,visualstudiocode,python
 # Edit at https://www.gitignore.io/?templates=git,windows,notepadpp,visualstudiocode,python

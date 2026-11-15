@@ -348,6 +348,13 @@
 
 	<!-- HTML Template Scripts -->
 		<script defer>
+			window.addEventListener('load', function() {
+				window.setTimeout(function() {
+					document.body.classList.remove('is-preload');
+				}, 100);
+			});
+		</script>
+		<script defer>
 			window.addEventListener('load', function () {
 				const pgtitle = document.location.href.match(/[^\/]+$/)[0] //get page name e.g. map.html
 				try {

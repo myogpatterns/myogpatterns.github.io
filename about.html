@@ -15,6 +15,7 @@
 		<link rel="stylesheet" href="assets/css/components/header.css" />
 		<link rel="stylesheet" href="assets/css/components/nav.css" />
 		<link rel="stylesheet" href="assets/css/components/footer.css" />
+		<link rel="stylesheet" href="assets/css/components/lightbox.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<link rel="preconnect" href="https://www.googletagmanager.com">
 		<script defer src="assets/js/components/header.js" type="text/javascript"></script>
@@ -58,7 +59,7 @@
 							<p>LearnMYOG's mission is to empower outdoor enthusiasts to create their own high-performance gear by providing accessible sewing patterns, comprehensive tutorials, and a supportive community. We believe that anyone can design and sew custom gear that suits their unique adventures, fostering creativity and self-sufficiency in the process. Whether you're a seasoned sewist or just starting out, LearnMYOG is here to help you craft durable, functional, and stylish outdoor gear tailored to your needs.</p>
 						</div>
 						<div>
-							<a href="images/about/profile.JPG" class="image"><img src="images/about/profile.JPG" alt="Me" title="Profile Picture" /></a>
+							<a href="images/about/profile.JPG" class="image" data-lightbox="gallery-lightbox"><img src="images/about/profile.JPG" alt="Me" title="Profile Picture" /></a>
 						</div>
 					</div>
 				</div>
@@ -67,22 +68,22 @@
 				<!-- Gallery -->
 				<section class="gallery style1 small">
 					<article>
-						<a href="images/about/Eight Mile Lake.jpg" class="image">
+						<a href="images/about/Eight Mile Lake.jpg" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/about/thumbs/Eight Mile Lake.jpg" alt="Enjoying summer in Washington" title="Enjoying summer in Washington" />
 						</a>
 					</article>
 					<article>
-						<a href="images/about/Colchuck Lake.jpg" class="image">
+						<a href="images/about/Colchuck Lake.jpg" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/about/thumbs/Colchuck Lake.jpg" alt="Summer day hiking in Alpine Lakes Wilderness" title="Summer day hiking in Alpine Lakes Wilderness" />
 						</a>
 					</article>
 					<article>
-						<a href="images/about/Mary Peak.JPG" class="image">
+						<a href="images/about/Mary Peak.JPG" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/about/thumbs/Mary Peak.JPG" alt="Scrambling for peaks with the Mountaineers." title="Scrambling for peaks with the Mountaineers." />
 						</a>
 					</article>
 					<article>
-						<a href="images/about/Paradise Rainier NP.JPG" class="image">
+						<a href="images/about/Paradise Rainier NP.JPG" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/about/thumbs/Paradise Rainier NP.JPG" alt="Spring snowshoeing in Rainier NP." title="Spring snowshoeing in Rainier NP." />
 						</a>
 					</article>
@@ -147,7 +148,7 @@
 								<dt>How long have you been sewing?</dt>
 								<dd>I sewed my first backpack in 2017, used for a <a href="https://www.outdoors.org/destinations/massachusetts-and-new-hampshire/" target="_blank">hut-to-hut</a> hike in the White Mountains. It rained. A LOT. But my pack carried comfortaby and my gear stayed dry. Since 2019, I've been sewing more often. LearnMYOG started in 2020. 
 									<div>
-										<a href="images/about/whites.jpg" class="image">
+										<a href="images/about/whites.jpg" class="image" data-lightbox="gallery-lightbox">
 											<img src="images/about/thumbs/whites.jpg" alt="Our experience" style="aspect-ratio: 3/2;object-fit:cover; width:10rem;" title="Our experience 'hiking the Whites' with my first MYOG backpack." />
 										</a>
 									</div>
@@ -231,6 +232,13 @@
 		<footer-template></footer-template>
 
 		<script defer>
+			window.addEventListener('load', function() {
+				window.setTimeout(function() {
+					document.body.classList.remove('is-preload');
+				}, 100);
+			});
+		</script>
+		<script defer>
 			window.addEventListener('load', function () {
 				const pgtitle = document.location.href.match(/[^\/]+$/)[0] //get page name e.g. map.html
 				try {
@@ -241,6 +249,7 @@
 				}
 			}, false);
 		</script>
+		<script defer src="assets/js/components/lightbox.js" type="text/javascript"></script>
 	</body>
 	<!--
 		Story by HTML5 UP

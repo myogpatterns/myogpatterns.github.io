@@ -1,0 +1,18 @@
+{
+  "name": "learnmyog-qa",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "First-order browser QA for LearnMYOG refactor",
+  "scripts": {
+    "qa": "playwright test",
+    "qa:headed": "playwright test --headed",
+    "install:browsers": "playwright install"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "^1.65.1",
+    "axe-core": "^4.14.0",
+    "playwright": "^1.53.0"
+  }
+}

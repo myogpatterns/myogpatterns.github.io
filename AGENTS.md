@@ -20,3 +20,21 @@
 - Logo must be legible with good contrast on dark purple background (dark mode) and light background (light mode).
 - Spotlight section background on index.html uses a CSS variable selectable by site owner.
 - color-switcher.js removed; dark-mode switching deferred (theme.js removed). CSS color variables retained in assets/css/components/theme.css for future theming.
+
+# Git / Commit Policy
+- Do NOT commit changes unless explicitly requested by the user.
+- `git diff` is acceptable for review; commits only happen after user QA approval.
+
+# Issue Creation Pattern
+- When asked to "create an issue" or "create a ticket", create a new md file in the `.agents/issues/` folder starting with `001` and incrementing for each subsequent issue.
+- Filename format: `{number}-{short-description}.md` (e.g. `001-nav-bar-mobile-button.md`).
+- Each issue must include YAML front matter at the top with: `name` (unique short name), `date-created` (YYYY-MM-DD), and `state` (default `open`). The agent updates `state` to `completed` once the ticket is implemented.
+- Below the front matter goes the issue description provided when the ticket is created.
+- Issues are tickets to revisit or fix later; they can be worked in isolation or together if they relate.
+
+# QA Tooling — Playwright
+- `npx playwright test` runs first-order browser QA against `http://localhost:5501` (your VS Code Live Server). Keep Live Server running on port 5501 before running.
+- Config: `playwright.config.js` (Chromium, baseURL `http://localhost:5501`). Tests live in `tests/qa.spec.js`.
+- What it checks: every page returns 200 with zero console errors and zero failed CSS/JS assets; jQuery presence per page; landmarks (skip-link, main) on refactored pages; axe critical/serious violations reported per page; lightbox open/Esc-close; nav toggle open/close.
+- `package.json` scripts: `npm run qa` (if added) or `npx playwright test`. Screenshots save to `test-results/` on failure.
+- Add one test per major checkpoint in `IMPLEMENTATION_PLAN.md` (e.g. Checkpoint 2.1 lightbox, 2.2 calculator multi-instance output updates, 2.3 map markers/store-shelf, 2.4 hardware filters, 2.5 gallery filters, 2.6 no jQuery network, 3.1 page template, 3.2 responsive images, 7.1 excluded pages unchanged, 9.1 no 404s after cleanup). Treat a new checkpoint test as required before marking that phase complete.
