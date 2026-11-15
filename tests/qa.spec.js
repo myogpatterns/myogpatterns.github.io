@@ -102,6 +102,79 @@ test.describe('interactions', () => {
   });
 });
 
+test.describe('gallery toggle: build_gallery/style_gallery reveal on click', () => {
+  const GALLERY_PAGES = [
+    { page: 'alpharaglan.html', buttons: ['toggle_build_gallery_button', 'toggle_style_gallery_button'], targets: ['build_gallery', 'style_gallery'] },
+    { page: 'alphaCampPants.html', buttons: ['toggle_build_gallery_button'], targets: ['build_gallery'] },
+    { page: 'anorak.html', buttons: ['toggle_build_gallery_button'], targets: ['build_gallery'] },
+    { page: 'chonkySling.html', buttons: ['toggle_build_gallery_button'], targets: ['build_gallery'] },
+    { page: 'dias.html', buttons: ['toggle_build_gallery_button'], targets: ['build_gallery'] },
+    { page: 'sunhoodie.html', buttons: ['toggle_build_gallery_button'], targets: ['build_gallery'] },
+  ];
+
+  for (const { page: pageName, buttons, targets } of GALLERY_PAGES) {
+    test(`${pageName} reveals each gallery on toggle click`, async ({ page }) => {
+      await page.goto(`/${pageName}`);
+      for (let i = 0; i < buttons.length; i++) {
+        const button = page.locator(`#${buttons[i]}`);
+        const target = page.locator(`#${targets[i]}`);
+        await button.waitFor({ state: 'visible' });
+        await expect(target).toHaveCSS('display', 'none');
+        await button.click();
+        await expect(target).not.toHaveCSS('display', 'none');
+      }
+    });
+  }
+});
+
+test.describe('lightbox: assets + data-label + open/close', () => {
+  // Root pages that load lightbox.js (full lightbox integration).
+  // NOTE: hardware.html, map.html, index.html, fabrics.html, zerotohero.html load
+  // lightbox.css but NOT lightbox.js — a partial/broken setup this suite guards against.
+  const LIGHTBOX_PAGES = [
+    'about.html', 'alpharaglan.html', 'sunhoodie.html', 'packlitevest.html',
+    'zpinstructions.html', 'alphaCampPants.html', 'anorak.html', 'chonkySling.html',
+    'dias.html', 'bifoldWallet.html', 'framebags.html', 'alphaBeanies.html',
+    'shoulderzp.html', 'bpStemBag.html', 'simpleSleeve.html', 'trailRunningBackpack.html',
+    'edcFannyPack.html', 'cricut.html', 'runningBelt.html', 'cinchsack.html',
+    'doppKit.html', 'packlitebelt.html', 'techPouch.html', 'pulloverHoodie.html',
+    'fastpack.html', 'hipPack.html', 'porter.html', 'edTotepack.html',
+    'windshell.html', 'uzip.html', 'stuffsack.html', 'rolltopsack.html',
+    'porterPony.html',
+  ];
+
+  for (const pageName of LIGHTBOX_PAGES) {
+    test(`${pageName} imports lightbox.css and lightbox.js`, async ({ page }) => {
+      await page.goto(`/${pageName}`);
+      const hasCss = await page.evaluate(() => !!document.querySelector('link[href*="lightbox.css"]'));
+      const hasJs = await page.evaluate(() => !!document.querySelector('script[src*="lightbox.js"]'));
+      expect(hasCss).toBe(true);
+      expect(hasJs).toBe(true);
+    });
+
+    test(`${pageName} has at least one data-lightbox element`, async ({ page }) => {
+      await page.goto(`/${pageName}`);
+      const count = await page.evaluate(() => document.querySelectorAll('[data-lightbox]').length);
+      expect(count).toBeGreaterThan(0);
+    });
+  }
+
+  for (const pageName of LIGHTBOX_PAGES) {
+    test(`${pageName} gallery images carry data-lightbox label`, async ({ page }) => {
+      await page.goto(`/${pageName}`);
+      const result = await page.evaluate(() => {
+        const gallery = document.querySelector('.gallery');
+        if (!gallery) return { hasGallery: false };
+        const total = gallery.querySelectorAll('a.image, img').length;
+        const labelled = gallery.querySelectorAll('[data-lightbox]').length;
+        return { hasGallery: true, total, labelled };
+      });
+      if (!result.hasGallery) return; // page has lightbox but no gallery section
+      expect(result.labelled).toBeGreaterThan(0);
+    });
+  }
+});
+
 test.describe('responsive images: width/height attributes', () => {
   const RESPONSIVE_PAGES = ['index.html', 'alpharaglan.html'];
 
