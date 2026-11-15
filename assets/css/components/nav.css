@@ -2,13 +2,18 @@
 #nav .menu button {
     background: none;
     border: none;
-    padding: 1.5em;
+    padding: 0.6em;
     color: inherit;
     font: inherit;
     cursor: pointer;
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    height: auto;
+    line-height: 1;
+    text-transform: none;
+    box-shadow: none;
+    border-radius: 0.25em;
 }
 
 #nav .menu button:focus-visible {
