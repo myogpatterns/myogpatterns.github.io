@@ -44,3 +44,26 @@
 - Use `.agents/temp/` for working scripts or markdown files that will not be kept after successful implementation.
 - Use `.agents/skills/` for repeatable skill-based actions.
 - Never install Python packages via pip unless Pillow or similar is unavailable via homebrew; prefer system-installed packages.
+
+# Parallel Task Handoff to Subagents
+- Whenever possible, use the `task` tool for independent, non-overlapping units of work (research, file edits, QA runs) that can run in parallel.
+- Provide full context in the prompt: file paths, exact requirements, acceptance criteria, and how to report back.
+- Collect all subagent results before proceeding to dependent steps; do not start work that depends on a subagent's output until it returns.
+- Do not duplicate work a subagent is already handling; partition the work up front so no two subagents edit the same file.
+
+# Git Worktrees & Feature Branches
+- Worktrees share one `.git` object database — they are isolated working directories, not branches that require merging.
+- Use worktrees within `modern-web-guidance` branch. Avoid diverged branching.
+- A `+` next to a branch name in `git branch -v` means it is checked out in a linked worktree — not uncommitted changes or a diverged branch.
+- Do not assume worktree commits need to be merged into `modern-web-guidance` — check `git merge-base` first; if the worktree commit is an ancestor, nothing unique needs merging.
+
+## Git Cleanup After Task Completion
+Prioritize a clean repository: avoid diverging branches and lingering worktree directories on disk after they're no longer valid.
+
+- When an Agent Manager task completes and its changes are committed to `modern-web-guidance`, clean up the linked worktree and feature branch. Use judgement on timing — leave idle worktrees if they may be reused soon, but remove them once they're no longer needed.
+- Before deleting anything, verify no unique commits exist: `git merge-base --is-ancestor <branch-name> modern-web-guidance && echo "safe to delete"`.
+- Remove the worktree directory with `git worktree remove <path>`; use `--force` only if you're sure changes are committed elsewhere.
+- Delete the feature branch with `git branch -d <branch-name>` (refuses if unmerged commits exist — safety guard). Use `-D` only after confirming work is fully committed to `modern-web-guidance`.
+- If `git merge-base` fails (branch has unique commits), do NOT delete until merged into `modern-web-guidance`.
+- If an Agent Manager session is still `busy` or `retry`, wait for it to finish first.
+- Kilo-managed pool worktrees (under `/Users/tim/.local/share/kilo/worktree-pool/`) are managed by Kilo — leave those alone unless you're certain they're stale.
