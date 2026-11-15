@@ -16,6 +16,9 @@
 		<link rel="stylesheet" href="assets/css/components/header.css" />
 		<link rel="stylesheet" href="assets/css/components/nav.css" />
 		<link rel="stylesheet" href="assets/css/components/footer.css" />
+
+		<link rel="stylesheet" href="assets/css/components/lightbox.css" />
+
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<script defer src="assets/js/components/header.js" type="text/javascript"></script>
 		<script defer src="assets/js/components/nav.js" type="text/javascript"></script>
@@ -34,7 +37,7 @@
 	</head>
 	<body class="is-preload">
 
-		<a href="#main" class="skip-link">Skip to main content</a>
+		<a href="#main-content" class="skip-link">Skip to main content</a>
 	<!-- Wrapper -->
 		<div id="wrapper" class="divided">
 
@@ -48,7 +51,7 @@
 			
 			<!-- Zip Pouch Generator -->
 			<section class="wrapper style2 align-center">
-				<div id="main" class="inner">
+				<main id="main-content" class="inner">
 					
 					<header>
 						<h1>Cinch Sack Pattern Generator</h1>
@@ -57,12 +60,12 @@
 					
 					<div class="gallery style1 small">
 						<article>
-							<a href="images\cinchsack\cinch.jpg" class="image">
+							<a href="images\cinchsack\cinch.jpg" class="image" data-lightbox="gallery-lightbox">
 								<img src="images\cinchsack\cinch.jpg" alt="Dimension for generator input"  title="Dimension for generator input" />
 							</a>
 						</article>
 						<article>
-							<a href="images\cinchsack\sample.jpg" class="image">
+							<a href="images\cinchsack\sample.jpg" class="image" data-lightbox="gallery-lightbox">
 								<img src="images\cinchsack\sample.jpg" alt="Small stuff sack made with this generator"  title="Small stuff sack made with this generator" />
 							</a>
 						</article>
@@ -328,7 +331,7 @@
 							</div>
 						</section>
 					</div>
-				</div>
+				</main>
 			</section>
 
 		</div>

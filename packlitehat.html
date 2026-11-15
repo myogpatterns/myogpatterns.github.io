@@ -17,6 +17,9 @@
 		<link rel="stylesheet" href="assets/css/components/header.css" />
 		<link rel="stylesheet" href="assets/css/components/nav.css" />
 		<link rel="stylesheet" href="assets/css/components/footer.css" />
+
+		<link rel="stylesheet" href="assets/css/components/lightbox.css" />
+
     <noscript>
         <link rel="stylesheet" href="assets/css/noscript.css" />
     </noscript>
@@ -37,9 +40,8 @@
 </head>
 
 <body class="is-preload">
-		<a href="#main" class="skip-link">Skip to main content</a>
-    <div id="main"> <!-- Build Article -->
-        <div id="wrapper" class="divided">
+		<a href="#main-content" class="skip-link">Skip to main content</a>
+    <div id="wrapper" class="divided">
 
             <!-- Banner -->
             <header-template></header-template>
@@ -49,7 +51,7 @@
                 <nav-template></nav-template>
             </div>
 
-            <div id="main"> <!-- Build Article -->
+            <main id="main-content"> <!-- Build Article -->
 
                 <section class="wrapper style1 align-center">
                     <div class="inner">
@@ -67,43 +69,43 @@
                             </a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/whitefront.jpg" class="image">
+                            <a href="images/packlitehats/whitefront.jpg" class="image" data-lightbox="gallery-lightbox">
                             <img src="images/packlitehats/thumbs/whitefront.jpg" alt="Foam brim thats packable and durable" title="Foam brim thats packable and durable" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/whiteback.jpg" class="image">
+                            <a href="images/packlitehats/whiteback.jpg" class="image" data-lightbox="gallery-lightbox">
                             <img src="images/packlitehats/thumbs/whiteback.jpg" alt="Adjustable closure with multiple options" title="Adjustable closure with multiple options" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/underside.jpg" class="image">
+                            <a href="images/packlitehats/underside.jpg" class="image" data-lightbox="gallery-lightbox">
                             <img src="images/packlitehats/thumbs/underside.jpg" alt="Clean interior finish techniques described" title="Clean interior finish techniques described" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/IMG_1136.jpg" class="image">
+                            <a href="images/packlitehats/IMG_1136.jpg" class="image" data-lightbox="gallery-lightbox">
                             <img src="images/packlitehats/thumbs/IMG_1136.jpg" alt="Packlite 5-Panel Hat" title="Packlite 5-Panel Hat" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/IMG_1137.jpg" class="image">
+                            <a href="images/packlitehats/IMG_1137.jpg" class="image" data-lightbox="gallery-lightbox">
                             <img src="images/packlitehats/thumbs/IMG_1137.jpg" alt="Adjustable fit with common gear-making hardware" title="Adjustable fit with common gear-making hardware" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/IMG_1138.jpg" class="image">
+                            <a href="images/packlitehats/IMG_1138.jpg" class="image" data-lightbox="gallery-lightbox">
                             <img src="images/packlitehats/thumbs/IMG_1138.jpg" alt="Sew At Home with Lightweight Technical Fabrics" title="Sew At Home with Lightweight Technical Fabrics" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/hat6panel.jpg" class="image">
+                            <a href="images/packlitehats/hat6panel.jpg" class="image" data-lightbox="gallery-lightbox">
                             <img src="images/packlitehats/thumbs/hat6panel.jpg" alt="Packlite 6-Panel Hat Included" title="Packlite 6-Panel Hat Included" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/IMG_1024.jpg" class="image">
+                            <a href="images/packlitehats/IMG_1024.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/packlitehats/thumbs/IMG_1024.jpg" alt="Multiple Brims Lengths and Material Options" title="Multiple Brims Lengths and Material Options" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/IMG_1022.jpg" class="image">
+                            <a href="images/packlitehats/IMG_1022.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/packlitehats/thumbs/IMG_1022.jpg" alt="Multiple Sizes for Tailored Fit" title="Multiple Sizes for Tailored Fit" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/packlitehats/instructions.png" class="image">
+                            <a href="images/packlitehats/instructions.png" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/packlitehats/thumbs/instructions.png" alt="Detailed step-by-step illustrated instructions" title="Detailed step-by-step illustrated instructions" loading="lazy" /></a>
                         </article>
                     </div>
@@ -297,8 +299,10 @@
                     </div>
                 </section>
 
+                </main>
                 <!-- Footer -->
                 <footer-template></footer-template>
+    </div>
 
                 <script defer>
                     window.addEventListener('load', function () {

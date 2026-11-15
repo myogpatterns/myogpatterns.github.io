@@ -16,6 +16,9 @@
 		<link rel="stylesheet" href="assets/css/components/header.css" />
 		<link rel="stylesheet" href="assets/css/components/nav.css" />
 		<link rel="stylesheet" href="assets/css/components/footer.css" />
+
+		<link rel="stylesheet" href="assets/css/components/lightbox.css" />
+
     <noscript>
         <link rel="stylesheet" href="assets/css/noscript.css" />
     </noscript>
@@ -36,9 +39,8 @@
 </head>
 
 <body class="is-preload">
-		<a href="#main" class="skip-link">Skip to main content</a>
-    <div id="main"> <!-- Build Article -->
-        <div id="wrapper" class="divided">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div id="wrapper" class="divided">
 
             <!-- Banner -->
             <header-template></header-template>
@@ -48,7 +50,7 @@
                 <nav-template></nav-template>
             </div>
 
-            <div id="main"> <!-- Build Article -->
+            <main id="main-content"> <!-- Build Article -->
 
                 <section class="wrapper style1 align-center">
                     <div class="inner">
@@ -60,44 +62,44 @@
                     <!-- Gallery -->
                     <div class="gallery style1 small">
                         <article>
-                            <a href="images/anorak/hero 1.jpg" class="image">
+                            <a href="images/anorak/hero 1.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/hero 1.jpg" alt="Oversized Anorak designed for outdoor layering and weather protection" title="Oversized Anorak designed for outdoor layering and weather protection" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/anorak/stuffed.jpg" class="image">
+                            <a href="images/anorak/stuffed.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/stuffed.jpg" alt="Packable design that stuffs easily into its own pocket for travel" title="Packable design that stuffs easily into its own pocket for travel" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/anorak/anorak.jpg" class="image">
+                            <a href="images/anorak/anorak.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/anorak.jpg" alt="Classic technical anorak silhouette with modern styling" title="Classic technical anorak silhouette with modern styling" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/anorak/front zip.jpg" class="image">
+                            <a href="images/anorak/front zip.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/front zip.jpg" alt="Roomy front kangaroo pocket with secure zip access" title="Roomy front kangaroo pocket with secure zip access" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/anorak/railing.jpg" class="image">
+                            <a href="images/anorak/railing.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/railing.jpg" alt="Adjustable three-piece hood for custom weather coverage" title="Adjustable three-piece hood for custom weather coverage" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/anorak/side seam.jpg" class="image">
+                            <a href="images/anorak/side seam.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/side seam.jpg" alt="Professional-grade construction details for technical fabrics" title="Professional-grade construction details for technical fabrics" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/anorak/eyelets.jpg" class="image">
+                            <a href="images/anorak/eyelets.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/eyelets.jpg" alt="Reinforced, stretchy waist cinch for durable drawcord adjustment" title="Reinforced, stretchy waist cinch for durable drawcord adjustment" loading="lazy" /></a>
                         </article>
                         
                         <article>
-                            <a href="images/anorak/front2.jpg" class="image">
+                            <a href="images/anorak/front2.jpg" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/front2.jpg" alt="Deep quarter-zip placket for easy ventilation and layering" title="Deep quarter-zip placket for easy ventilation and layering" loading="lazy" /></a>
                         </article>
                         <article>
-                            <a href="images/anorak/pattern sample.png" class="image">
+                            <a href="images/anorak/pattern sample.png" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/pattern sample.png" alt="Multi-size layered PDF pattern with clear size-graduated lines" title="Multi-size layered PDF pattern with clear size-graduated lines" loading="lazy" /></a>
                         </article>
                         <article >
-                            <a href="images/anorak/instructions sample.png" class="image">
+                            <a href="images/anorak/instructions sample.png" class="image" data-lightbox="gallery-lightbox">
                                 <img src="images/anorak/thumbs/instructions sample.png" alt="Step-by-step illustrated instructions for foolproof assembly" title="Step-by-step illustrated instructions for foolproof assembly" loading="lazy" style="object-position: top;"/></a>
                         </article>
                     </div>
@@ -353,8 +355,10 @@
                     </div>
                 </section>
 
+                </main>
                 <!-- Footer -->
                 <footer-template></footer-template>
+    </div>
 
                 <script defer>
                     window.addEventListener('load', function () {

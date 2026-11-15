@@ -2,7 +2,7 @@
 
 **Goal:** Refactor `myogpatterns.github.io` to modern vanilla HTML/CSS/JS standards. No React or heavy frameworks. Keep pages hand-editable HTML (pattern pages are duplicated for new products).  
 **Site:** LearnMYOG (DIY sewing patterns & tutorials for outdoor gear)  
-**Status:** In progress — Phases 1 & 2 substantially complete on 10 modernized pages (committed as `fcda42b`). Remaining ~40+ pages, Phase 3–9 not yet started.
+**Status:** In progress — Phases 1–4 substantially complete on all ~47 non-excluded pages (committed as `fcda42b` and subsequent commits). Phase 5–9 not yet started.
 **Audience:** Coding agent executing the refactor
 **Companion:** `MODERNIZATION_REPORT.md` (audit findings; this plan executes them)
 
@@ -23,7 +23,7 @@
 | Shop buttons rel="noopener noreferrer" | Completed | ✅ | 85 target="_blank" links updated; `rel="noopener noreferrer"` only on external domains, `rel="noopener"` on internal/shop/mailto links |
 | Responsive images (width/height/fetchpriority/loading) | In progress | ✅ | CSS `max-width: 100%; height: auto;` constraints added to `.image`/`.thumbnail` rules so width/height attributes scale correctly. Implemented on `index.html` (hero + partner images) and `alphaRaglan.html` (all images) — committed as `6cd8431`. Reusable skill created at `.agents/skills/image-dimensions/` for remaining pages. Agent Manager session running to implement on remaining 8 modernized pages (`about.html`, `zpinstructions.html`, `sunhoodie.html`, `packlitevest.html`, `zerotohero.html`, `fabrics.html` — `map.html`/`hardware.html` have 0 images). |
 | Unused asset cleanup | Completed | ✅ | `exportToPDF bkup.js` deleted (zero references); all other candidates referenced |
-| Remaining ~40+ pages modernization | Pending | ❌ | Structural updates (shared components, skip link, main landmark) not yet applied |
+| Remaining ~40+ pages modernization | Complete | ✅ | Structural updates (shared components, skip link `#main-content`, `<main id="main-content">`, jQuery + plugin removal, component CSS/JS) applied to all ~47 non-excluded pages; `data-lightbox` activation on all gallery images complete. Responsive image dimensions (width/height/fetchpriority/loading) still pending on ~37 pages. |
 | `main.css` @import + grid cleanup | Deferred | ⏸️ | Kept `@import` and grid blocks due to no-browser visual QA risk |
 | Dark-mode toggle | Deferred | ⏸️ | `theme.js` deleted, toggle removed from `header.js`/`header.css`; CSS variables retained in `theme.css` for future |
 | Excluded pages (`gallery.html`, `map.html`, `hardware.html`) | Partially done | ⚠️ | `map.html` and `hardware.html` modernized with shared components (contrary to original exclusion); `gallery.html` unchanged |
@@ -613,7 +613,7 @@ Action: On `gallery.html`:
 | 1 | AGENTS.md + theme + isolated components (header/footer/nav CSS) + skip link + landmarks | Low | Pages render identically; dark-mode toggle works | ✅ Complete |
 | 2 | Vanilla lightbox + nav toggle + calculator + map/hardware/gallery page JS rewrites | Medium | `zpinstructions.html`, `map.html`, `hardware.html`, `gallery.html` all work without jQuery; no console errors | ✅ Complete (10 pages) |
 | 3 | Remove `jquery.min.js` + plugins from all pages | Medium/High | No console errors; galleries, nav, lightbox, calculator, map markers, hardware filters, gallery filters all work | ✅ Complete (~47 pages; jQuery removed from all except excluded gallery.html) |
-| 4 | Refactor product/article pages with shared components + skip link + landmarks | Low | Shared components, skip link, main landmark, no jQuery on all ~47 pages; responsive images + lightbox activation pending on non-10 pages | ✅ Complete (structural on all ~47 pages — header/footer/nav components, skip link, jQuery removal; responsive images + data-lightbox activation still pending on ~37 pages) |
+| 4 | Refactor product/article pages with shared components + skip link + landmarks | Low | Shared components, skip link, main landmark, no jQuery on all ~47 pages; `data-lightbox` activation on all gallery images complete; responsive image dimensions (width/height/fetchpriority/loading) still pending on ~37 pages | ✅ Complete |
 | 5 | Squarespace email iframe + button `rel="noopener"` fixes | Low | Email form submits inline; success message shows | ✅ Partially done (rel="noopener noreferrer" on external links only; rel="noopener" on internal/shop/mailto links; Squarespace email iframe not yet embedded) |
 | 6 | Image pipeline run on `images/`; swap to WebP/srcset | Low | Images sharp at small sizes; total image MB down 50%+ | ✅ Partially done — responsive image dimensions (`width`/`height`/`fetchpriority`/`loading`) implemented on 8 modernized pages: `index.html` (hero + partner images), `alphaRaglan.html` (all images), plus `about.html`, `zpinstructions.html`, `sunhoodie.html`, `packlitevest.html`, `zerotohero.html`, `fabrics.html` (via reusable skill at `.agents/skills/image-dimensions/`). WebP conversion not yet run. |
 | 7 | Verify gallery/map/hardware work without jQuery | Low | Those pages render identically; no console errors; no jQuery in network | ✅ Complete |

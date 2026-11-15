@@ -17,6 +17,9 @@
 		<link rel="stylesheet" href="assets/css/components/header.css" />
 		<link rel="stylesheet" href="assets/css/components/nav.css" />
 		<link rel="stylesheet" href="assets/css/components/footer.css" />
+
+		<link rel="stylesheet" href="assets/css/components/lightbox.css" />
+
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<script defer src="assets/js/components/header.js" type="text/javascript"></script>
 		<script defer src="assets/js/components/nav.js" type="text/javascript"></script>
@@ -37,7 +40,7 @@
 
 	
 
-		<a href="#main" class="skip-link">Skip to main content</a>
+		<a href="#main-content" class="skip-link">Skip to main content</a>
 	<!-- Wrapper -->
 		<div id="wrapper" class="divided">
 
@@ -49,7 +52,7 @@
             <nav-template></nav-template>
         </div>
 
-		<div id="main">
+		<main id="main-content">
 
 			<section class="wrapper style1 align-center">
 				<div class="inner">
@@ -61,7 +64,7 @@
 							</p>
 						</div>
 						<div>
-							<a href="images/digitalworkflow/cricut.jpg" class="image"><img src="images/digitalworkflow/cricut.jpg" alt="Cricut Maker" title="Cricut Maker" /></a>
+							<a href="images/digitalworkflow/cricut.jpg" class="image" data-lightbox="gallery-lightbox"><img src="images/digitalworkflow/cricut.jpg" alt="Cricut Maker" title="Cricut Maker" /></a>
 						</div>
 					</div>
 				</div>
@@ -73,32 +76,32 @@
 							<img src="images/digitalworkflow/thumbs/hat.jpg" alt="RBTR Maker Challenge Running Hat" title="RBTR Maker Challenge Running Hat" loading="lazy" /><div class="play-button"></div></a>
 					</article>
 					<article>
-						<a href="images/digitalworkflow/labels.jpg" class="image">
+						<a href="images/digitalworkflow/labels.jpg" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/digitalworkflow/thumbs/labels.jpg" alt="Cricut cut vinyl labels" title="Cricut cut vinyl labels" />
 						</a>
 					</article>
 					<article>
-						<a href="images/digitalworkflow/labels2.jpg" class="image">
+						<a href="images/digitalworkflow/labels2.jpg" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/digitalworkflow/thumbs/labels2.jpg" alt="Stealthy HTV on Cordura nylon" title="Stealthy HTV on Cordura nylon" />
 						</a>
 					</article>
 					<article>
-						<a href="images/digitalworkflow/weeding.jpg" class="image">
+						<a href="images/digitalworkflow/weeding.jpg" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/digitalworkflow/thumbs/weeding.jpg" alt="Weeding excess vinyl from labels and stickers" title="Weeding excess vinyl from labels and stickers" />
 						</a>
 					</article>
 					<article>
-						<a href="images/digitalworkflow/respect.jpg" class="image">
+						<a href="images/digitalworkflow/respect.jpg" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/digitalworkflow/thumbs/respect.jpg" alt="Removable vinyl machine tattoo" title="Removable vinyl machine tattoo" />
 						</a>
 					</article>
 					<article>
-						<a href="images/digitalworkflow/basiclabels.jpg" class="image">
+						<a href="images/digitalworkflow/basiclabels.jpg" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/digitalworkflow/thumbs/basiclabels.jpg" alt="Simple project labels applied to grosgrain ribbon" title="Simple project labels applied to grosgrain ribbon" />
 						</a>
 					</article>
 					<article>
-						<a href="images/digitalworkflow/stretch.jpg" class="image">
+						<a href="images/digitalworkflow/stretch.jpg" class="image" data-lightbox="gallery-lightbox">
 							<img src="images/digitalworkflow/thumbs/stretch.jpg" alt="Label applied to stretch pocket" title="Label applied to stretch pocket" />
 						</a>
 					</article>
@@ -163,7 +166,9 @@
 			</section>
 		</div>
 
-		<!-- Footer -->
+		</main>
+
+<!-- Footer -->
 		<footer-template></footer-template>
 
 		<script defer>
