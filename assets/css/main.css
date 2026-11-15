@@ -8626,6 +8626,7 @@ input::-moz-focus-inner {
 	
 	.partners > a > img {
 		height:2.5rem;
+		width: auto;
 	}
 
 		.ratings-container > .partners {
@@ -8642,6 +8643,7 @@ input::-moz-focus-inner {
 	
 		.ratings-container > .partners > a > img {
 			height: 2rem;
+			width: auto;
 		}
 
 	.partners > * {
