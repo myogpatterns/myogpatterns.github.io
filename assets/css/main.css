@@ -2777,21 +2777,27 @@ input::-moz-focus-inner {
 		border-radius: 4px;
 		display: inline-block;
 		position: relative;
+		max-width: 100%;
+		height: auto;
 	}
 
 		.image img {
 			display: block;
 			border-radius: 4px;
+			max-width: 100%;
+			height: auto;
 		}
 
 		.image.left, .image.right {
 			/*width: 40%;*/
 			max-width: 12rem;
+			height: auto;
 		}
 
-			.image.left img, .image.right img {
-				width: 100%;
-			}
+		.image.left img, .image.right img {
+			width: 100%;
+			height: auto;
+		}
 
 		.image.left {
 			float: left;
@@ -2812,17 +2818,20 @@ input::-moz-focus-inner {
 
 		.image.small img {
 			width: 100%;
+			height: auto;
 		}
 
 		.image.fit {
 			display: block;
 			margin: 0 0 0.5rem 0; /*was 2rem on bottom*/
 			width: 100%;
+			height: auto;
 		}
 
-			.image.fit img {
-				width: 100%;
-			}
+		.image.fit img {
+			width: 100%;
+			height: auto;
+		}
 
 		.image.main {
 			display: block;
@@ -2832,17 +2841,19 @@ input::-moz-focus-inner {
 			object-fit: cover;
 		}
 
-			.image.main img {
-				width: 100%;
-			}
+		.image.main img {
+			width: 100%;
+			height: auto;
+		}
 		.image.icons {
 			height:100px;
 			max-width: 10rem;
 			margin: 0 0 0 0;
 		}
-			.image.icons img {
-				width: 100%;
-			}
+		.image.icons img {
+			width: 100%;
+			height: auto;
+		}
 		.image.preview {
 			height:200px;
 			max-width: 30rem;
@@ -2850,6 +2861,7 @@ input::-moz-focus-inner {
 		}
 			.image.preview img {
 				width: 100%;
+				height: auto;
 			}
 
 		.image.medium-tall {
@@ -2861,6 +2873,7 @@ input::-moz-focus-inner {
 		}
 			.image.medium-tall img {
 				width: 100%;
+				height: auto;
 			}
 		.image.square {
 			aspect-ratio: 1/1;
@@ -2874,11 +2887,15 @@ input::-moz-focus-inner {
 	border-radius: 4px;
 	display: inline-block;
 	position: relative;
+	max-width: 100%;
+	height: auto;
 }
 
 	.thumbnail img {
 		display: block;
 		border-radius: 4px;
+		max-width: 100%;
+		height: auto;
 	}
 	.thumbnail.landscape {
 		aspect-ratio:2/1;
@@ -2898,8 +2915,9 @@ input::-moz-focus-inner {
 		max-width: 12rem;
 	}
 
-		.thumbnail.left img, .thumbnail.right img {
+		.thumbnail.left img, .thumbnail.right img, .thumbnail.left, .thumbnail.right {
 			width: 100%;
+			height: auto;
 		}
 
 	.thumbnail.left {
@@ -2920,8 +2938,9 @@ input::-moz-focus-inner {
 		width: 100%;
 	}
 
-		.thumbnail.fit img {
+		.thumbnail.fit img, .thumbnail.fit {
 			width: 100%;
+			height: auto;
 		}
 
 /* Vendor Partner Logo */

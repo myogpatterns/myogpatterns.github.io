@@ -423,12 +423,13 @@ Image pipeline recommendation (Phase 6) below.
 
 **Objective:** Keep existing shop styling and button links; no visible design changes except replacing color-switcher with theme.js and adding the email iframe. No new shop pages, no embedded product cards, no price/stock fields, no Squarespace-branded buttons.
 
-### 8.1 Shop buttons (keep existing styling)
+### 8.1 Shop buttons (keep existing styling and content)
 
 Keep the current "Buy" buttons on product pages as-is in terms of layout and styling. Only change:
 
 - Ensure buttons use site-wide button classes/variables so they pick up the theme colors automatically
-- Add `rel="noopener noreferrer"` to any `target="_blank"` links (security P0)
+- Add `rel="noopener"` to any `target="_blank"` links (security P0)
+- Do not add `rel="noreferrer"` to shop.learnmyog.com links to preserve analytics
 - Buttons link directly to Squarespace product/checkout pages as they do now
 
 No `/shop.html` stub page, no "View all patterns" link, no in-stock/price display fields, no Squarespace-branded buttons.
@@ -448,7 +449,7 @@ Replace the commented-out Benchmark opt-in (`index.html` lines 307–335) with a
   <iframe
     src="https://shop.learnmyog.com/newsletter"
     width="100%"
-    height="420"
+    height="520"
     style="border: none; border-radius: 8px; overflow: hidden; display: block;"
     title="Email signup"
     loading="lazy">
@@ -612,9 +613,9 @@ Action: On `gallery.html`:
 | 1 | AGENTS.md + theme + isolated components (header/footer/nav CSS) + skip link + landmarks | Low | Pages render identically; dark-mode toggle works | ✅ Complete |
 | 2 | Vanilla lightbox + nav toggle + calculator + map/hardware/gallery page JS rewrites | Medium | `zpinstructions.html`, `map.html`, `hardware.html`, `gallery.html` all work without jQuery; no console errors | ✅ Complete (10 pages) |
 | 3 | Remove `jquery.min.js` + plugins from all pages | Medium/High | No console errors; galleries, nav, lightbox, calculator, map markers, hardware filters, gallery filters all work | ✅ Complete (10 pages) |
-| 4 | Refactor `index.html`, `alpharaglan.html`, `sunhoodie.html`, `packlitevest.html`, `zerotohero.html` with shared components + images | Low | All pass Lighthouse audit; responsive on mobile/desktop | ✅ Complete (10 pages — shared components, jQuery removal, lightbox done; responsive images reverted — broke styling; remaining ~40+ pending) |
+| 4 | Refactor `index.html`, `alpharaglan.html`, `sunhoodie.html`, `packlitevest.html`, `zerotohero.html` with shared components + images | Low | All pass Lighthouse audit; responsive on mobile/desktop | ✅ Complete (10 pages — shared components, jQuery removal, lightbox done; responsive images on index.html hero/partner images and alphaRaglan.html all images; index.html preview images skipped due to CSS `height: 200px` conflict on `.image.preview` class; remaining ~40+ pending) |
 | 5 | Squarespace email iframe + button `rel="noopener"` fixes | Low | Email form submits inline; success message shows | ✅ Partially done (rel="noopener noreferrer" on external links only; rel="noopener" on internal/shop/mailto links; Squarespace email iframe not yet embedded) |
-| 6 | Image pipeline run on `images/`; swap to WebP/srcset | Low | Images sharp at small sizes; total image MB down 50%+ | ⏳ Not started (width/height/fetchpriority/loading attributes reverted — broke styling; will revisit with CSS constraints) |
+| 6 | Image pipeline run on `images/`; swap to WebP/srcset | Low | Images sharp at small sizes; total image MB down 50%+ | ⏳ Partially done (width/height/fetchpriority/loading on index.html hero + partner images and alphaRaglan.html all images; WebP conversion not yet run) |
 | 7 | Verify gallery/map/hardware work without jQuery | Low | Those pages render identically; no console errors; no jQuery in network | ✅ Complete |
 | 8 | SEO redirects (if restructuring) + sitemap update | Low | Old top-landing URLs 301 to new or remain live | ⏳ Not started |
 | 9 | Unused asset cleanup | Low | No dead JS files served; all remaining assets referenced by at least one page | ✅ Complete (`exportToPDF bkup.js` deleted; all other candidates referenced and retained) |
