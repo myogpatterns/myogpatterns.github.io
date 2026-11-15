@@ -2814,6 +2814,8 @@ input::-moz-focus-inner {
 		.image.small {
 			margin: 0 1rem 1rem 1rem;
 			max-height: 10rem;
+			width: auto;
+			height: auto;
 		}
 
 		.image.small img {
@@ -2950,6 +2952,7 @@ input::-moz-focus-inner {
 	display: inline-block;
 	position: relative;
 	max-width: 200px;
+	height: auto;
 }
 
 	.partner.desaturated {
