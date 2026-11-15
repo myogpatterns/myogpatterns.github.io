@@ -1,5 +1,4 @@
 @import url(all.min.css);
-@import url(video.css);
 /*@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,300i,400,400i");*/
 @import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap');
 
@@ -2389,11 +2388,9 @@ input::-moz-focus-inner {
 		form > .fields {
 			display: -moz-flex;
 			display: -webkit-flex;
-			display: -ms-flex;
 			display: flex;
 			-moz-flex-wrap: wrap;
 			-webkit-flex-wrap: wrap;
-			-ms-flex-wrap: wrap;
 			flex-wrap: wrap;
 			width: calc(80% + 3rem);
 			margin: -1.5rem 0 2rem -1.5rem;
@@ -2402,11 +2399,9 @@ input::-moz-focus-inner {
 			form > .fields > .field {
 				-moz-flex-grow: 0;
 				-webkit-flex-grow: 0;
-				-ms-flex-grow: 0;
 				flex-grow: 0;
 				-moz-flex-shrink: 0;
 				-webkit-flex-shrink: 0;
-				-ms-flex-shrink: 0;
 				flex-shrink: 0;
 				padding: 1.5rem 0 0 1.5rem;
 				width: calc(100% - 1.5rem);
@@ -2511,13 +2506,7 @@ input::-moz-focus-inner {
 		text-overflow: ellipsis;
 	}
 
-		select:focus::-ms-value {
-			background-color: transparent;
-		}
 
-		select::-ms-expand {
-			display: none;
-		}
 
 	input[type="text"],
 	input[type="number"],
@@ -2550,7 +2539,6 @@ input::-moz-focus-inner {
 			text-decoration: none;
 			-moz-user-select: none;
 			-webkit-user-select: none;
-			-ms-user-select: none;
 			user-select: none;
 			cursor: pointer;
 			display: inline-block;
@@ -2617,9 +2605,6 @@ input::-moz-focus-inner {
 		opacity: 1.0;
 	}
 
-	:-ms-input-placeholder {
-		opacity: 1.0;
-	}
 
 	label {
 		color: #000000;
@@ -2694,9 +2679,6 @@ input::-moz-focus-inner {
 		color: rgba(0, 0, 0, 0.75) !important;
 	}
 
-	:-ms-input-placeholder {
-		color: rgba(0, 0, 0, 0.75) !important;
-	}
 
 /* Icon */
 
@@ -3064,7 +3046,6 @@ input::-moz-focus-inner {
 	ul.actions {
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		cursor: default;
 		list-style: none;
@@ -3080,7 +3061,6 @@ input::-moz-focus-inner {
 		ul.actions.special {
 			-moz-justify-content: center;
 			-webkit-justify-content: center;
-			-ms-justify-content: center;
 			justify-content: center;
 			width: 100%;
 			margin-left: 0;
@@ -3093,7 +3073,6 @@ input::-moz-focus-inner {
 		ul.actions.stacked {
 			-moz-flex-direction: column;
 			-webkit-flex-direction: column;
-			-ms-flex-direction: column;
 			flex-direction: column;
 			margin-left: 0;
 		}
@@ -3113,11 +3092,9 @@ input::-moz-focus-inner {
 			ul.actions.fit li {
 				-moz-flex-grow: 1;
 				-webkit-flex-grow: 1;
-				-ms-flex-grow: 1;
 				flex-grow: 1;
 				-moz-flex-shrink: 1;
 				-webkit-flex-shrink: 1;
-				-ms-flex-shrink: 1;
 				flex-shrink: 1;
 				width: 100%;
 			}
@@ -3135,7 +3112,6 @@ input::-moz-focus-inner {
 			ul.actions:not(.fixed) {
 				-moz-flex-direction: column;
 				-webkit-flex-direction: column;
-				-ms-flex-direction: column;
 				flex-direction: column;
 				margin-left: 0;
 				width: 100% !important;
@@ -3144,11 +3120,9 @@ input::-moz-focus-inner {
 				ul.actions:not(.fixed) li {
 					-moz-flex-grow: 1;
 					-webkit-flex-grow: 1;
-					-ms-flex-grow: 1;
 					flex-grow: 1;
 					-moz-flex-shrink: 1;
 					-webkit-flex-shrink: 1;
-					-ms-flex-shrink: 1;
 					flex-shrink: 1;
 					padding: 1rem 0 0 0;
 					text-align: center;
@@ -3246,15 +3220,12 @@ input::-moz-focus-inner {
 	.youtube {
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-wrap: wrap;
 		-webkit-flex-wrap: wrap;
-		-ms-flex-wrap: wrap;
 		flex-wrap: wrap;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		position: relative;
 	}
@@ -3419,14 +3390,12 @@ input::-moz-focus-inner {
 	.banner.onload-content-fade-up .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	body.is-preload .banner.onload-content-fade-up .content {
 		-moz-transform: translateY(1rem);
 		-webkit-transform: translateY(1rem);
-		-ms-transform: translateY(1rem);
 		transform: translateY(1rem);
 		opacity: 0;
 	}
@@ -3434,14 +3403,12 @@ input::-moz-focus-inner {
 	.banner.onload-content-fade-down .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	body.is-preload .banner.onload-content-fade-down .content {
 		-moz-transform: translateY(-1rem);
 		-webkit-transform: translateY(-1rem);
-		-ms-transform: translateY(-1rem);
 		transform: translateY(-1rem);
 		opacity: 0;
 	}
@@ -3449,14 +3416,12 @@ input::-moz-focus-inner {
 	.banner.onload-content-fade-left .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	body.is-preload .banner.onload-content-fade-left .content {
 		-moz-transform: translateX(1rem);
 		-webkit-transform: translateX(1rem);
-		-ms-transform: translateX(1rem);
 		transform: translateX(1rem);
 		opacity: 0;
 	}
@@ -3464,14 +3429,12 @@ input::-moz-focus-inner {
 	.banner.onload-content-fade-right .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	body.is-preload .banner.onload-content-fade-right .content {
 		-moz-transform: translateX(-1rem);
 		-webkit-transform: translateX(-1rem);
-		-ms-transform: translateX(-1rem);
 		transform: translateX(-1rem);
 		opacity: 0;
 	}
@@ -3479,7 +3442,6 @@ input::-moz-focus-inner {
 	.banner.onload-content-fade-in .content {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 	}
 
@@ -3490,25 +3452,21 @@ input::-moz-focus-inner {
 	.banner.onload-image-fade-up .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.banner.onload-image-fade-up .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	body.is-preload .banner.onload-image-fade-up .image {
 		-moz-transform: translateY(1rem);
 		-webkit-transform: translateY(1rem);
-		-ms-transform: translateY(1rem);
 		transform: translateY(1rem);
 		opacity: 0;
 	}
@@ -3520,25 +3478,21 @@ input::-moz-focus-inner {
 	.banner.onload-image-fade-down .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.banner.onload-image-fade-down .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	body.is-preload .banner.onload-image-fade-down .image {
 		-moz-transform: translateY(-1rem);
 		-webkit-transform: translateY(-1rem);
-		-ms-transform: translateY(-1rem);
 		transform: translateY(-1rem);
 		opacity: 0;
 	}
@@ -3550,25 +3504,21 @@ input::-moz-focus-inner {
 	.banner.onload-image-fade-left .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.banner.onload-image-fade-left .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	body.is-preload .banner.onload-image-fade-left .image {
 		-moz-transform: translateX(1rem);
 		-webkit-transform: translateX(1rem);
-		-ms-transform: translateX(1rem);
 		transform: translateX(1rem);
 		opacity: 0;
 	}
@@ -3580,25 +3530,21 @@ input::-moz-focus-inner {
 	.banner.onload-image-fade-right .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.banner.onload-image-fade-right .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	body.is-preload .banner.onload-image-fade-right .image {
 		-moz-transform: translateX(-1rem);
 		-webkit-transform: translateX(-1rem);
-		-ms-transform: translateX(-1rem);
 		transform: translateX(-1rem);
 		opacity: 0;
 	}
@@ -3610,7 +3556,6 @@ input::-moz-focus-inner {
 	.banner.onload-image-fade-in .image img {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 	}
 
@@ -3621,14 +3566,12 @@ input::-moz-focus-inner {
 	.banner.onscroll-content-fade-up .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	.banner.onscroll-content-fade-up.is-inactive .content {
 		-moz-transform: translateY(1rem);
 		-webkit-transform: translateY(1rem);
-		-ms-transform: translateY(1rem);
 		transform: translateY(1rem);
 		opacity: 0;
 	}
@@ -3636,14 +3579,12 @@ input::-moz-focus-inner {
 	.banner.onscroll-content-fade-down .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	.banner.onscroll-content-fade-down.is-inactive .content {
 		-moz-transform: translateY(-1rem);
 		-webkit-transform: translateY(-1rem);
-		-ms-transform: translateY(-1rem);
 		transform: translateY(-1rem);
 		opacity: 0;
 	}
@@ -3651,14 +3592,12 @@ input::-moz-focus-inner {
 	.banner.onscroll-content-fade-left .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	.banner.onscroll-content-fade-left.is-inactive .content {
 		-moz-transform: translateX(1rem);
 		-webkit-transform: translateX(1rem);
-		-ms-transform: translateX(1rem);
 		transform: translateX(1rem);
 		opacity: 0;
 	}
@@ -3666,14 +3605,12 @@ input::-moz-focus-inner {
 	.banner.onscroll-content-fade-right .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	.banner.onscroll-content-fade-right.is-inactive .content {
 		-moz-transform: translateX(-1rem);
 		-webkit-transform: translateX(-1rem);
-		-ms-transform: translateX(-1rem);
 		transform: translateX(-1rem);
 		opacity: 0;
 	}
@@ -3681,7 +3618,6 @@ input::-moz-focus-inner {
 	.banner.onscroll-content-fade-in .content {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 	}
 
@@ -3692,25 +3628,21 @@ input::-moz-focus-inner {
 	.banner.onscroll-image-fade-up .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.banner.onscroll-image-fade-up .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	.banner.onscroll-image-fade-up.is-inactive .image {
 		-moz-transform: translateY(1rem);
 		-webkit-transform: translateY(1rem);
-		-ms-transform: translateY(1rem);
 		transform: translateY(1rem);
 		opacity: 0;
 	}
@@ -3722,25 +3654,21 @@ input::-moz-focus-inner {
 	.banner.onscroll-image-fade-down .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.banner.onscroll-image-fade-down .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	.banner.onscroll-image-fade-down.is-inactive .image {
 		-moz-transform: translateY(-1rem);
 		-webkit-transform: translateY(-1rem);
-		-ms-transform: translateY(-1rem);
 		transform: translateY(-1rem);
 		opacity: 0;
 	}
@@ -3752,25 +3680,21 @@ input::-moz-focus-inner {
 	.banner.onscroll-image-fade-left .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.banner.onscroll-image-fade-left .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	.banner.onscroll-image-fade-left.is-inactive .image {
 		-moz-transform: translateX(1rem);
 		-webkit-transform: translateX(1rem);
-		-ms-transform: translateX(1rem);
 		transform: translateX(1rem);
 		opacity: 0;
 	}
@@ -3782,25 +3706,21 @@ input::-moz-focus-inner {
 	.banner.onscroll-image-fade-right .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.banner.onscroll-image-fade-right .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	.banner.onscroll-image-fade-right.is-inactive .image {
 		-moz-transform: translateX(-1rem);
 		-webkit-transform: translateX(-1rem);
-		-ms-transform: translateX(-1rem);
 		transform: translateX(-1rem);
 		opacity: 0;
 	}
@@ -3812,7 +3732,6 @@ input::-moz-focus-inner {
 	.banner.onscroll-image-fade-in .image img {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 	}
 
@@ -3825,19 +3744,15 @@ input::-moz-focus-inner {
 	.banner.style1 {
 		-moz-align-items: -moz-stretch;
 		-webkit-align-items: -webkit-stretch;
-		-ms-align-items: -ms-stretch;
 		align-items: stretch;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-direction: row;
 		-webkit-flex-direction: row;
-		-ms-flex-direction: row;
 		flex-direction: row;
 		-moz-justify-content: -moz-flex-end;
 		-webkit-justify-content: -webkit-flex-end;
-		-ms-justify-content: -ms-flex-end;
 		justify-content: flex-end;
 		position: relative;
 		text-align: left;
@@ -3848,15 +3763,12 @@ input::-moz-focus-inner {
 			padding: 7rem 7rem 5rem 7rem ;
 			-moz-align-self: center;
 			-webkit-align-self: center;
-			-ms-align-self: center;
 			align-self: center;
 			-moz-flex-grow: 1;
 			-webkit-flex-grow: 1;
-			-ms-flex-grow: 1;
 			flex-grow: 1;
 			-moz-flex-shrink: 1;
 			-webkit-flex-shrink: 1;
-			-ms-flex-shrink: 1;
 			flex-shrink: 1;
 			width: 50%;
 			max-width: 48rem;
@@ -3866,11 +3778,9 @@ input::-moz-focus-inner {
 		.banner.style1 .image {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			border-radius: 0;
 			width: 50%;
@@ -3879,11 +3789,9 @@ input::-moz-focus-inner {
 			.banner.style1 .image img {
 				-moz-object-fit: cover;
 				-webkit-object-fit: cover;
-				-ms-object-fit: cover;
 				object-fit: cover;
 				-moz-object-position: center;
 				-webkit-object-position: center;
-				-ms-object-position: center;
 				object-position: center;
 				display: block;
 				position: absolute;
@@ -3931,7 +3839,6 @@ input::-moz-focus-inner {
 			.banner.style1 {
 				-moz-flex-direction: column-reverse;
 				-webkit-flex-direction: column-reverse;
-				-ms-flex-direction: column-reverse;
 				flex-direction: column-reverse;
 				text-align: center;
 			}
@@ -3939,15 +3846,12 @@ input::-moz-focus-inner {
 				.banner.style1 .content {
 					display: -moz-flex;
 					display: -webkit-flex;
-					display: -ms-flex;
 					display: flex;
 					-moz-flex-direction: column;
 					-webkit-flex-direction: column;
-					-ms-flex-direction: column;
 					flex-direction: column;
 					-moz-justify-content: center;
 					-webkit-justify-content: center;
-					-ms-justify-content: center;
 					justify-content: center;
 					width: 100%;
 					max-width: 100%;
@@ -3980,7 +3884,6 @@ input::-moz-focus-inner {
 		.banner.style1.orient-right {
 			-moz-flex-direction: row-reverse;
 			-webkit-flex-direction: row-reverse;
-			-ms-flex-direction: row-reverse;
 			flex-direction: row-reverse;
 		}
 
@@ -3989,7 +3892,6 @@ input::-moz-focus-inner {
 				.banner.style1.orient-right {
 					-moz-flex-direction: column-reverse;
 					-webkit-flex-direction: column-reverse;
-					-ms-flex-direction: column-reverse;
 					flex-direction: column-reverse;
 				}
 
@@ -4014,14 +3916,12 @@ input::-moz-focus-inner {
 		.banner.style1.image-position-left .image img {
 			-moz-object-position: left;
 			-webkit-object-position: left;
-			-ms-object-position: left;
 			object-position: left;
 		}
 
 		.banner.style1.image-position-right .image img {
 			-moz-object-position: right;
 			-webkit-object-position: right;
-			-ms-object-position: right;
 			object-position: right;
 		}
 
@@ -4031,15 +3931,12 @@ input::-moz-focus-inner {
 		padding: 3.25rem 5.25rem 3.25rem 5.25rem ;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		background-color: inherit;
 		position: relative;
@@ -4061,11 +3958,9 @@ input::-moz-focus-inner {
 		.banner.style2 .image {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			position: absolute;
 			width: 100%;
@@ -4078,11 +3973,9 @@ input::-moz-focus-inner {
 			.banner.style2 .image img {
 				-moz-object-fit: cover;
 				-webkit-object-fit: cover;
-				-ms-object-fit: cover;
 				object-fit: cover;
 				-moz-object-position: center;
 				-webkit-object-position: center;
-				-ms-object-position: center;
 				object-position: center;
 				display: block;
 				position: absolute;
@@ -4148,7 +4041,6 @@ input::-moz-focus-inner {
 		.banner.style2.orient-left {
 			-moz-justify-content: -moz-flex-start;
 			-webkit-justify-content: -webkit-flex-start;
-			-ms-justify-content: -ms-flex-start;
 			justify-content: flex-start;
 			padding-left: 0;
 		}
@@ -4161,7 +4053,6 @@ input::-moz-focus-inner {
 		.banner.style2.orient-right {
 			-moz-justify-content: -moz-flex-end;
 			-webkit-justify-content: -webkit-flex-end;
-			-ms-justify-content: -ms-flex-end;
 			justify-content: flex-end;
 			padding-right: 0;
 		}
@@ -4182,14 +4073,12 @@ input::-moz-focus-inner {
 		.banner.style2.image-position-left .image img {
 			-moz-object-position: left;
 			-webkit-object-position: left;
-			-ms-object-position: left;
 			object-position: left;
 		}
 
 		.banner.style2.image-position-right .image img {
 			-moz-object-position: right;
 			-webkit-object-position: right;
-			-ms-object-position: right;
 			object-position: right;
 		}
 
@@ -4199,19 +4088,15 @@ input::-moz-focus-inner {
 		padding: 7rem 7rem 5rem 7rem ;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-direction: row-reverse;
 		-webkit-flex-direction: row-reverse;
-		-ms-flex-direction: row-reverse;
 		flex-direction: row-reverse;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		position: relative;
 		text-align: left;
@@ -4226,11 +4111,9 @@ input::-moz-focus-inner {
 		.banner.style3 .image {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			width: 21rem;
 			height: 21rem;
@@ -4241,11 +4124,9 @@ input::-moz-focus-inner {
 			.banner.style3 .image img {
 				-moz-object-fit: cover;
 				-webkit-object-fit: cover;
-				-ms-object-fit: cover;
 				object-fit: cover;
 				-moz-object-position: center;
 				-webkit-object-position: center;
-				-ms-object-position: center;
 				object-position: center;
 				display: block;
 				width: 100%;
@@ -4288,7 +4169,6 @@ input::-moz-focus-inner {
 				padding: 2.5rem 2rem 0.5rem 2rem ;
 				-moz-align-items: -moz-flex-start;
 				-webkit-align-items: -webkit-flex-start;
-				-ms-align-items: -ms-flex-start;
 				align-items: flex-start;
 			}
 
@@ -4305,11 +4185,9 @@ input::-moz-focus-inner {
 			.banner.style3 {
 				-moz-align-items: center;
 				-webkit-align-items: center;
-				-ms-align-items: center;
 				align-items: center;
 				-moz-flex-direction: column-reverse;
 				-webkit-flex-direction: column-reverse;
-				-ms-flex-direction: column-reverse;
 				flex-direction: column-reverse;
 				text-align: center;
 			}
@@ -4332,7 +4210,6 @@ input::-moz-focus-inner {
 		.banner.style3.orient-left {
 			-moz-flex-direction: row;
 			-webkit-flex-direction: row;
-			-ms-flex-direction: row;
 			flex-direction: row;
 		}
 
@@ -4353,7 +4230,6 @@ input::-moz-focus-inner {
 				.banner.style3.orient-left {
 					-moz-flex-direction: column-reverse;
 					-webkit-flex-direction: column-reverse;
-					-ms-flex-direction: column-reverse;
 					flex-direction: column-reverse;
 				}
 
@@ -4374,14 +4250,12 @@ input::-moz-focus-inner {
 		.banner.style3.image-position-left .image img {
 			-moz-object-position: left;
 			-webkit-object-position: left;
-			-ms-object-position: left;
 			object-position: left;
 		}
 
 		.banner.style3.image-position-right .image img {
 			-moz-object-position: right;
 			-webkit-object-position: right;
-			-ms-object-position: right;
 			object-position: right;
 		}
 
@@ -4392,15 +4266,12 @@ input::-moz-focus-inner {
 		/*padding: 3rem 3.75rem 3rem 3.75rem ;*/
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		color: #ffffff;
 		position: relative;
@@ -4433,7 +4304,6 @@ input::-moz-focus-inner {
 	.banner.style4 .content .logo {
 		-moz-transition: border-color 0.2s ease-in-out, color 0.2s ease-in-out, opacity 0.5s ease, -moz-transform 0.5s ease, visibility 0.5s;
 		-webkit-transition: border-color 0.2s ease-in-out, color 0.2s ease-in-out, opacity 0.5s ease, -webkit-transform 0.5s ease, visibility 0.5s;
-		-ms-transition: border-color 0.2s ease-in-out, color 0.2s ease-in-out, opacity 0.5s ease, -ms-transform 0.5s ease, visibility 0.5s;
 		transition: border-color 0.2s ease-in-out, color 0.2s ease-in-out, opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
 		pointer-events: auto;
 		border-style: solid;
@@ -4462,11 +4332,9 @@ input::-moz-focus-inner {
 	.banner.style4 .image {
 		-moz-flex-grow: 0;
 		-webkit-flex-grow: 0;
-		-ms-flex-grow: 0;
 		flex-grow: 0;
 		-moz-flex-shrink: 0;
 		-webkit-flex-shrink: 0;
-		-ms-flex-shrink: 0;
 		flex-shrink: 0;
 		position: absolute;
 		width: 100%;
@@ -4481,11 +4349,9 @@ input::-moz-focus-inner {
 		.banner.style4 .image img {
 			-moz-object-fit: cover;
 			-webkit-object-fit: cover;
-			-ms-object-fit: cover;
 			object-fit: cover;
 			-moz-object-position: center;
 			-webkit-object-position: center;
-			-ms-object-position: center;
 			object-position: center;
 			display: block;
 			position: absolute;
@@ -4514,7 +4380,6 @@ input::-moz-focus-inner {
 	.banner.style4.orient-left {
 		-moz-justify-content: -moz-flex-start;
 		-webkit-justify-content: -webkit-flex-start;
-		-ms-justify-content: -ms-flex-start;
 		justify-content: flex-start;
 		padding-left: 0;
 	}
@@ -4527,7 +4392,6 @@ input::-moz-focus-inner {
 	.banner.style4.orient-right {
 		-moz-justify-content: -moz-flex-end;
 		-webkit-justify-content: -webkit-flex-end;
-		-ms-justify-content: -ms-flex-end;
 		justify-content: flex-end;
 		padding-right: 0;
 	}
@@ -4548,14 +4412,12 @@ input::-moz-focus-inner {
 	.banner.style4.image-position-left .image img {
 		-moz-object-position: left;
 		-webkit-object-position: left;
-		-ms-object-position: left;
 		object-position: left;
 	}
 
 	.banner.style4.image-position-right .image img {
 		-moz-object-position: right;
 		-webkit-object-position: right;
-		-ms-object-position: right;
 		object-position: right;
 	}
 		
@@ -4566,15 +4428,12 @@ input::-moz-focus-inner {
 		padding: 7rem 7rem 5rem 7rem ;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		background-color: inherit;
 		position: relative;
@@ -4593,11 +4452,9 @@ input::-moz-focus-inner {
 		.banner.style5 .image {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			position: absolute;
 			width: 100%;
@@ -4611,11 +4468,9 @@ input::-moz-focus-inner {
 			.banner.style5 .image img {
 				-moz-object-fit: cover;
 				-webkit-object-fit: cover;
-				-ms-object-fit: cover;
 				object-fit: cover;
 				-moz-object-position: center;
 				-webkit-object-position: center;
-				-ms-object-position: center;
 				object-position: center;
 				display: block;
 				position: absolute;
@@ -4673,14 +4528,12 @@ input::-moz-focus-inner {
 		.banner.style5.image-position-left .image img {
 			-moz-object-position: left;
 			-webkit-object-position: left;
-			-ms-object-position: left;
 			object-position: left;
 		}
 
 		.banner.style5.image-position-right .image img {
 			-moz-object-position: right;
 			-webkit-object-position: right;
-			-ms-object-position: right;
 			object-position: right;
 		}
 
@@ -4697,14 +4550,12 @@ input::-moz-focus-inner {
 	.spotlight.onload-content-fade-up .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	body.is-preload .spotlight.onload-content-fade-up .content {
 		-moz-transform: translateY(1rem);
 		-webkit-transform: translateY(1rem);
-		-ms-transform: translateY(1rem);
 		transform: translateY(1rem);
 		opacity: 0;
 	}
@@ -4712,14 +4563,12 @@ input::-moz-focus-inner {
 	.spotlight.onload-content-fade-down .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	body.is-preload .spotlight.onload-content-fade-down .content {
 		-moz-transform: translateY(-1rem);
 		-webkit-transform: translateY(-1rem);
-		-ms-transform: translateY(-1rem);
 		transform: translateY(-1rem);
 		opacity: 0;
 	}
@@ -4727,14 +4576,12 @@ input::-moz-focus-inner {
 	.spotlight.onload-content-fade-left .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	body.is-preload .spotlight.onload-content-fade-left .content {
 		-moz-transform: translateX(1rem);
 		-webkit-transform: translateX(1rem);
-		-ms-transform: translateX(1rem);
 		transform: translateX(1rem);
 		opacity: 0;
 	}
@@ -4742,14 +4589,12 @@ input::-moz-focus-inner {
 	.spotlight.onload-content-fade-right .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	body.is-preload .spotlight.onload-content-fade-right .content {
 		-moz-transform: translateX(-1rem);
 		-webkit-transform: translateX(-1rem);
-		-ms-transform: translateX(-1rem);
 		transform: translateX(-1rem);
 		opacity: 0;
 	}
@@ -4757,7 +4602,6 @@ input::-moz-focus-inner {
 	.spotlight.onload-content-fade-in .content {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 	}
 
@@ -4768,25 +4612,21 @@ input::-moz-focus-inner {
 	.spotlight.onload-image-fade-up .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.spotlight.onload-image-fade-up .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	body.is-preload .spotlight.onload-image-fade-up .image {
 		-moz-transform: translateY(1rem);
 		-webkit-transform: translateY(1rem);
-		-ms-transform: translateY(1rem);
 		transform: translateY(1rem);
 		opacity: 0;
 	}
@@ -4798,25 +4638,21 @@ input::-moz-focus-inner {
 	.spotlight.onload-image-fade-down .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.spotlight.onload-image-fade-down .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	body.is-preload .spotlight.onload-image-fade-down .image {
 		-moz-transform: translateY(-1rem);
 		-webkit-transform: translateY(-1rem);
-		-ms-transform: translateY(-1rem);
 		transform: translateY(-1rem);
 		opacity: 0;
 	}
@@ -4828,25 +4664,21 @@ input::-moz-focus-inner {
 	.spotlight.onload-image-fade-left .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.spotlight.onload-image-fade-left .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	body.is-preload .spotlight.onload-image-fade-left .image {
 		-moz-transform: translateX(1rem);
 		-webkit-transform: translateX(1rem);
-		-ms-transform: translateX(1rem);
 		transform: translateX(1rem);
 		opacity: 0;
 	}
@@ -4858,25 +4690,21 @@ input::-moz-focus-inner {
 	.spotlight.onload-image-fade-right .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.spotlight.onload-image-fade-right .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	body.is-preload .spotlight.onload-image-fade-right .image {
 		-moz-transform: translateX(-1rem);
 		-webkit-transform: translateX(-1rem);
-		-ms-transform: translateX(-1rem);
 		transform: translateX(-1rem);
 		opacity: 0;
 	}
@@ -4888,7 +4716,6 @@ input::-moz-focus-inner {
 	.spotlight.onload-image-fade-in .image img {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 	}
 
@@ -4899,14 +4726,12 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-content-fade-up .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	.spotlight.onscroll-content-fade-up.is-inactive .content {
 		-moz-transform: translateY(1rem);
 		-webkit-transform: translateY(1rem);
-		-ms-transform: translateY(1rem);
 		transform: translateY(1rem);
 		opacity: 0;
 	}
@@ -4914,14 +4739,12 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-content-fade-down .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	.spotlight.onscroll-content-fade-down.is-inactive .content {
 		-moz-transform: translateY(-1rem);
 		-webkit-transform: translateY(-1rem);
-		-ms-transform: translateY(-1rem);
 		transform: translateY(-1rem);
 		opacity: 0;
 	}
@@ -4929,14 +4752,12 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-content-fade-left .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	.spotlight.onscroll-content-fade-left.is-inactive .content {
 		-moz-transform: translateX(1rem);
 		-webkit-transform: translateX(1rem);
-		-ms-transform: translateX(1rem);
 		transform: translateX(1rem);
 		opacity: 0;
 	}
@@ -4944,14 +4765,12 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-content-fade-right .content {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 	.spotlight.onscroll-content-fade-right.is-inactive .content {
 		-moz-transform: translateX(-1rem);
 		-webkit-transform: translateX(-1rem);
-		-ms-transform: translateX(-1rem);
 		transform: translateX(-1rem);
 		opacity: 0;
 	}
@@ -4959,7 +4778,6 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-content-fade-in .content {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 	}
 
@@ -4970,25 +4788,21 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-image-fade-up .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.spotlight.onscroll-image-fade-up .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	.spotlight.onscroll-image-fade-up.is-inactive .image {
 		-moz-transform: translateY(1rem);
 		-webkit-transform: translateY(1rem);
-		-ms-transform: translateY(1rem);
 		transform: translateY(1rem);
 		opacity: 0;
 	}
@@ -5000,25 +4814,21 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-image-fade-down .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.spotlight.onscroll-image-fade-down .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	.spotlight.onscroll-image-fade-down.is-inactive .image {
 		-moz-transform: translateY(-1rem);
 		-webkit-transform: translateY(-1rem);
-		-ms-transform: translateY(-1rem);
 		transform: translateY(-1rem);
 		opacity: 0;
 	}
@@ -5030,25 +4840,21 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-image-fade-left .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.spotlight.onscroll-image-fade-left .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	.spotlight.onscroll-image-fade-left.is-inactive .image {
 		-moz-transform: translateX(1rem);
 		-webkit-transform: translateX(1rem);
-		-ms-transform: translateX(1rem);
 		transform: translateX(1rem);
 		opacity: 0;
 	}
@@ -5060,25 +4866,21 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-image-fade-right .image {
 		-moz-transition: opacity 0.75s ease-in-out, -moz-transform 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out, -webkit-transform 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out, -ms-transform 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out, transform 0.75s ease-in-out;
 	}
 
 		.spotlight.onscroll-image-fade-right .image img {
 			-moz-transition: opacity 0.75s ease-in-out;
 			-webkit-transition: opacity 0.75s ease-in-out;
-			-ms-transition: opacity 0.75s ease-in-out;
 			transition: opacity 0.75s ease-in-out;
 			-moz-transition-delay: 0.5625s;
 			-webkit-transition-delay: 0.5625s;
-			-ms-transition-delay: 0.5625s;
 			transition-delay: 0.5625s;
 		}
 
 	.spotlight.onscroll-image-fade-right.is-inactive .image {
 		-moz-transform: translateX(-1rem);
 		-webkit-transform: translateX(-1rem);
-		-ms-transform: translateX(-1rem);
 		transform: translateX(-1rem);
 		opacity: 0;
 	}
@@ -5090,7 +4892,6 @@ input::-moz-focus-inner {
 	.spotlight.onscroll-image-fade-in .image img {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 	}
 
@@ -5103,19 +4904,15 @@ input::-moz-focus-inner {
 	.spotlight.style1 {
 		-moz-align-items: -moz-stretch;
 		-webkit-align-items: -webkit-stretch;
-		-ms-align-items: -ms-stretch;
 		align-items: stretch;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-direction: row;
 		-webkit-flex-direction: row;
-		-ms-flex-direction: row;
 		flex-direction: row;
 		-moz-justify-content: -moz-flex-end;
 		-webkit-justify-content: -webkit-flex-end;
-		-ms-justify-content: -ms-flex-end;
 		justify-content: flex-end;
 		position: relative;
 		overflow-x: hidden;
@@ -5126,15 +4923,12 @@ input::-moz-focus-inner {
 			padding: 4rem 7rem 3rem 7rem ;
 			-moz-align-self: center;
 			-webkit-align-self: center;
-			-ms-align-self: center;
 			align-self: center;
 			-moz-flex-grow: 1;
 			-webkit-flex-grow: 1;
-			-ms-flex-grow: 1;
 			flex-grow: 1;
 			-moz-flex-shrink: 1;
 			-webkit-flex-shrink: 1;
-			-ms-flex-shrink: 1;
 			flex-shrink: 1;
 			width: 45%;
 			max-width: 64rem;
@@ -5144,11 +4938,9 @@ input::-moz-focus-inner {
 		.spotlight.style1 .image {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			width: 35%;
 			min-width: 25rem;
@@ -5158,11 +4950,9 @@ input::-moz-focus-inner {
 			.spotlight.style1 .image img {
 				-moz-object-fit: cover;
 				-webkit-object-fit: cover;
-				-ms-object-fit: cover;
 				object-fit: cover;
 				-moz-object-position: center;
 				-webkit-object-position: center;
-				-ms-object-position: center;
 				object-position: center;
 				display: block;
 				position: absolute;
@@ -5219,7 +5009,6 @@ input::-moz-focus-inner {
 		.spotlight.style1 {
 			-moz-flex-direction: column-reverse;
 			-webkit-flex-direction: column-reverse;
-			-ms-flex-direction: column-reverse;
 			flex-direction: column-reverse;
 			text-align: center !important;
 		}
@@ -5241,7 +5030,6 @@ input::-moz-focus-inner {
 		.spotlight.style1.orient-right {
 			-moz-flex-direction: row-reverse;
 			-webkit-flex-direction: row-reverse;
-			-ms-flex-direction: row-reverse;
 			flex-direction: row-reverse;
 		}
 
@@ -5250,7 +5038,6 @@ input::-moz-focus-inner {
 		.spotlight.style1.orient-right {
 			-moz-flex-direction: column-reverse;
 			-webkit-flex-direction: column-reverse;
-			-ms-flex-direction: column-reverse;
 			flex-direction: column-reverse;
 		}
 
@@ -5267,14 +5054,12 @@ input::-moz-focus-inner {
 		.spotlight.style1.image-position-left .image img {
 			-moz-object-position: left;
 			-webkit-object-position: left;
-			-ms-object-position: left;
 			object-position: left;
 		}
 
 		.spotlight.style1.image-position-right .image img {
 			-moz-object-position: right;
 			-webkit-object-position: right;
-			-ms-object-position: right;
 			object-position: right;
 		}
 
@@ -5284,19 +5069,15 @@ input::-moz-focus-inner {
 		padding: 7rem 7rem 5rem 7rem ;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-direction: row-reverse;
 		-webkit-flex-direction: row-reverse;
-		-ms-flex-direction: row-reverse;
 		flex-direction: row-reverse;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		position: relative;
 		overflow-x: hidden;
@@ -5311,11 +5092,9 @@ input::-moz-focus-inner {
 		.spotlight.style2 .image {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			width: 21rem;
 			height: 21rem;
@@ -5326,11 +5105,9 @@ input::-moz-focus-inner {
 			.spotlight.style2 .image img {
 				-moz-object-fit: cover;
 				-webkit-object-fit: cover;
-				-ms-object-fit: cover;
 				object-fit: cover;
 				-moz-object-position: center;
 				-webkit-object-position: center;
-				-ms-object-position: center;
 				object-position: center;
 				display: block;
 				width: 100%;
@@ -5373,7 +5150,6 @@ input::-moz-focus-inner {
 				padding: 2.5rem 2rem 0.5rem 2rem ;
 				-moz-align-items: -moz-flex-start;
 				-webkit-align-items: -webkit-flex-start;
-				-ms-align-items: -ms-flex-start;
 				align-items: flex-start;
 			}
 
@@ -5390,11 +5166,9 @@ input::-moz-focus-inner {
 			.spotlight.style2 {
 				-moz-align-items: center;
 				-webkit-align-items: center;
-				-ms-align-items: center;
 				align-items: center;
 				-moz-flex-direction: column-reverse;
 				-webkit-flex-direction: column-reverse;
-				-ms-flex-direction: column-reverse;
 				flex-direction: column-reverse;
 				text-align: center !important;
 			}
@@ -5413,7 +5187,6 @@ input::-moz-focus-inner {
 		.spotlight.style2.orient-left {
 			-moz-flex-direction: row;
 			-webkit-flex-direction: row;
-			-ms-flex-direction: row;
 			flex-direction: row;
 		}
 
@@ -5434,7 +5207,6 @@ input::-moz-focus-inner {
 				.spotlight.style2.orient-left {
 					-moz-flex-direction: column-reverse;
 					-webkit-flex-direction: column-reverse;
-					-ms-flex-direction: column-reverse;
 					flex-direction: column-reverse;
 				}
 
@@ -5455,14 +5227,12 @@ input::-moz-focus-inner {
 		.spotlight.style2.image-position-left .image img {
 			-moz-object-position: left;
 			-webkit-object-position: left;
-			-ms-object-position: left;
 			object-position: left;
 		}
 
 		.spotlight.style2.image-position-right .image img {
 			-moz-object-position: right;
 			-webkit-object-position: right;
-			-ms-object-position: right;
 			object-position: right;
 		}
 
@@ -5472,19 +5242,15 @@ input::-moz-focus-inner {
 		padding: 7rem 7rem 5rem 7rem ;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-direction: row-reverse;
 		-webkit-flex-direction: row-reverse;
-		-ms-flex-direction: row-reverse;
 		flex-direction: row-reverse;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		position: relative;
 		overflow-x: hidden;
@@ -5499,11 +5265,9 @@ input::-moz-focus-inner {
 		.spotlight.style3 .image {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			border-radius: 0;
 			border: solid 1px;
@@ -5517,11 +5281,9 @@ input::-moz-focus-inner {
 			.spotlight.style3 .image img {
 				-moz-object-fit: cover;
 				-webkit-object-fit: cover;
-				-ms-object-fit: cover;
 				object-fit: cover;
 				-moz-object-position: center;
 				-webkit-object-position: center;
-				-ms-object-position: center;
 				object-position: center;
 				display: block;
 				width: 100%;
@@ -5612,7 +5374,6 @@ input::-moz-focus-inner {
 				padding: 2.5rem 2rem 0.5rem 2rem ;
 				-moz-align-items: -moz-flex-start;
 				-webkit-align-items: -webkit-flex-start;
-				-ms-align-items: -ms-flex-start;
 				align-items: flex-start;
 			}
 
@@ -5644,11 +5405,9 @@ input::-moz-focus-inner {
 			.spotlight.style3 {
 				-moz-align-items: center;
 				-webkit-align-items: center;
-				-ms-align-items: center;
 				align-items: center;
 				-moz-flex-direction: column-reverse;
 				-webkit-flex-direction: column-reverse;
-				-ms-flex-direction: column-reverse;
 				flex-direction: column-reverse;
 				text-align: center !important;
 			}
@@ -5668,7 +5427,6 @@ input::-moz-focus-inner {
 		.spotlight.style3.orient-left {
 			-moz-flex-direction: row;
 			-webkit-flex-direction: row;
-			-ms-flex-direction: row;
 			flex-direction: row;
 		}
 
@@ -5682,7 +5440,6 @@ input::-moz-focus-inner {
 				.spotlight.style3.orient-left {
 					-moz-flex-direction: column-reverse;
 					-webkit-flex-direction: column-reverse;
-					-ms-flex-direction: column-reverse;
 					flex-direction: column-reverse;
 				}
 
@@ -5704,14 +5461,12 @@ input::-moz-focus-inner {
 		.spotlight.style3.image-position-left .image img {
 			-moz-object-position: left;
 			-webkit-object-position: left;
-			-ms-object-position: left;
 			object-position: left;
 		}
 
 		.spotlight.style3.image-position-right .image img {
 			-moz-object-position: right;
 			-webkit-object-position: right;
-			-ms-object-position: right;
 			object-position: right;
 		}
 
@@ -5721,15 +5476,12 @@ input::-moz-focus-inner {
 		padding: 7rem 5.25rem 5rem 5.25rem ;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		background-color: inherit;
 		position: relative;
@@ -5751,11 +5503,9 @@ input::-moz-focus-inner {
 		.spotlight.style4 .image {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			position: absolute;
 			width: 100%;
@@ -5768,11 +5518,9 @@ input::-moz-focus-inner {
 			.spotlight.style4 .image img {
 				-moz-object-fit: cover;
 				-webkit-object-fit: cover;
-				-ms-object-fit: cover;
 				object-fit: cover;
 				-moz-object-position: center;
 				-webkit-object-position: center;
-				-ms-object-position: center;
 				object-position: center;
 				display: block;
 				position: absolute;
@@ -5850,7 +5598,6 @@ input::-moz-focus-inner {
 		.spotlight.style4.orient-left {
 			-moz-justify-content: -moz-flex-start;
 			-webkit-justify-content: -webkit-flex-start;
-			-ms-justify-content: -ms-flex-start;
 			justify-content: flex-start;
 			padding-left: 0;
 		}
@@ -5863,7 +5610,6 @@ input::-moz-focus-inner {
 		.spotlight.style4.orient-right {
 			-moz-justify-content: -moz-flex-end;
 			-webkit-justify-content: -webkit-flex-end;
-			-ms-justify-content: -ms-flex-end;
 			justify-content: flex-end;
 			padding-right: 0;
 		}
@@ -5884,14 +5630,12 @@ input::-moz-focus-inner {
 		.spotlight.style4.image-position-left .image img {
 			-moz-object-position: left;
 			-webkit-object-position: left;
-			-ms-object-position: left;
 			object-position: left;
 		}
 
 		.spotlight.style4.image-position-right .image img {
 			-moz-object-position: right;
 			-webkit-object-position: right;
-			-ms-object-position: right;
 			object-position: right;
 		}
 
@@ -5901,15 +5645,12 @@ input::-moz-focus-inner {
 		padding: 7rem 5.25rem 5rem 5.25rem ;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		background-color: inherit;
 		position: relative;
@@ -5931,11 +5672,9 @@ input::-moz-focus-inner {
 		.spotlight.style5 .image {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			position: absolute;
 			width: 100%;
@@ -5948,11 +5687,9 @@ input::-moz-focus-inner {
 			.spotlight.style5 .image img {
 				-moz-object-fit: cover;
 				-webkit-object-fit: cover;
-				-ms-object-fit: cover;
 				object-fit: cover;
 				-moz-object-position: center;
 				-webkit-object-position: center;
-				-ms-object-position: center;
 				object-position: center;
 				display: block;
 				position: absolute;
@@ -6030,14 +5767,12 @@ input::-moz-focus-inner {
 		.spotlight.style5.orient-left {
 			-moz-justify-content: -moz-flex-start;
 			-webkit-justify-content: -webkit-flex-start;
-			-ms-justify-content: -ms-flex-start;
 			justify-content: flex-start;
 		}
 
 		.spotlight.style5.orient-right {
 			-moz-justify-content: -moz-flex-end;
 			-webkit-justify-content: -webkit-flex-end;
-			-ms-justify-content: -ms-flex-end;
 			justify-content: flex-end;
 		}
 
@@ -6052,14 +5787,12 @@ input::-moz-focus-inner {
 		.spotlight.style5.image-position-left .image img {
 			-moz-object-position: left;
 			-webkit-object-position: left;
-			-ms-object-position: left;
 			object-position: left;
 		}
 
 		.spotlight.style5.image-position-right .image img {
 			-moz-object-position: right;
 			-webkit-object-position: right;
-			-ms-object-position: right;
 			object-position: right;
 		}
 
@@ -6122,242 +5855,207 @@ input::-moz-focus-inner {
 	.gallery.onload-fade-in article .image img {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 		-moz-transition-delay: 4.8s;
 		-webkit-transition-delay: 4.8s;
-		-ms-transition-delay: 4.8s;
 		transition-delay: 4.8s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(1) .image img {
 		-moz-transition-delay: 0s;
 		-webkit-transition-delay: 0s;
-		-ms-transition-delay: 0s;
 		transition-delay: 0s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(2) .image img {
 		-moz-transition-delay: 0.15s;
 		-webkit-transition-delay: 0.15s;
-		-ms-transition-delay: 0.15s;
 		transition-delay: 0.15s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(3) .image img {
 		-moz-transition-delay: 0.3s;
 		-webkit-transition-delay: 0.3s;
-		-ms-transition-delay: 0.3s;
 		transition-delay: 0.3s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(4) .image img {
 		-moz-transition-delay: 0.45s;
 		-webkit-transition-delay: 0.45s;
-		-ms-transition-delay: 0.45s;
 		transition-delay: 0.45s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(5) .image img {
 		-moz-transition-delay: 0.6s;
 		-webkit-transition-delay: 0.6s;
-		-ms-transition-delay: 0.6s;
 		transition-delay: 0.6s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(6) .image img {
 		-moz-transition-delay: 0.75s;
 		-webkit-transition-delay: 0.75s;
-		-ms-transition-delay: 0.75s;
 		transition-delay: 0.75s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(7) .image img {
 		-moz-transition-delay: 0.9s;
 		-webkit-transition-delay: 0.9s;
-		-ms-transition-delay: 0.9s;
 		transition-delay: 0.9s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(8) .image img {
 		-moz-transition-delay: 1.05s;
 		-webkit-transition-delay: 1.05s;
-		-ms-transition-delay: 1.05s;
 		transition-delay: 1.05s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(9) .image img {
 		-moz-transition-delay: 1.2s;
 		-webkit-transition-delay: 1.2s;
-		-ms-transition-delay: 1.2s;
 		transition-delay: 1.2s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(10) .image img {
 		-moz-transition-delay: 1.35s;
 		-webkit-transition-delay: 1.35s;
-		-ms-transition-delay: 1.35s;
 		transition-delay: 1.35s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(11) .image img {
 		-moz-transition-delay: 1.5s;
 		-webkit-transition-delay: 1.5s;
-		-ms-transition-delay: 1.5s;
 		transition-delay: 1.5s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(12) .image img {
 		-moz-transition-delay: 1.65s;
 		-webkit-transition-delay: 1.65s;
-		-ms-transition-delay: 1.65s;
 		transition-delay: 1.65s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(13) .image img {
 		-moz-transition-delay: 1.8s;
 		-webkit-transition-delay: 1.8s;
-		-ms-transition-delay: 1.8s;
 		transition-delay: 1.8s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(14) .image img {
 		-moz-transition-delay: 1.95s;
 		-webkit-transition-delay: 1.95s;
-		-ms-transition-delay: 1.95s;
 		transition-delay: 1.95s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(15) .image img {
 		-moz-transition-delay: 2.1s;
 		-webkit-transition-delay: 2.1s;
-		-ms-transition-delay: 2.1s;
 		transition-delay: 2.1s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(16) .image img {
 		-moz-transition-delay: 2.25s;
 		-webkit-transition-delay: 2.25s;
-		-ms-transition-delay: 2.25s;
 		transition-delay: 2.25s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(17) .image img {
 		-moz-transition-delay: 2.4s;
 		-webkit-transition-delay: 2.4s;
-		-ms-transition-delay: 2.4s;
 		transition-delay: 2.4s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(18) .image img {
 		-moz-transition-delay: 2.55s;
 		-webkit-transition-delay: 2.55s;
-		-ms-transition-delay: 2.55s;
 		transition-delay: 2.55s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(19) .image img {
 		-moz-transition-delay: 2.7s;
 		-webkit-transition-delay: 2.7s;
-		-ms-transition-delay: 2.7s;
 		transition-delay: 2.7s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(20) .image img {
 		-moz-transition-delay: 2.85s;
 		-webkit-transition-delay: 2.85s;
-		-ms-transition-delay: 2.85s;
 		transition-delay: 2.85s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(21) .image img {
 		-moz-transition-delay: 3s;
 		-webkit-transition-delay: 3s;
-		-ms-transition-delay: 3s;
 		transition-delay: 3s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(22) .image img {
 		-moz-transition-delay: 3.15s;
 		-webkit-transition-delay: 3.15s;
-		-ms-transition-delay: 3.15s;
 		transition-delay: 3.15s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(23) .image img {
 		-moz-transition-delay: 3.3s;
 		-webkit-transition-delay: 3.3s;
-		-ms-transition-delay: 3.3s;
 		transition-delay: 3.3s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(24) .image img {
 		-moz-transition-delay: 3.45s;
 		-webkit-transition-delay: 3.45s;
-		-ms-transition-delay: 3.45s;
 		transition-delay: 3.45s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(25) .image img {
 		-moz-transition-delay: 3.6s;
 		-webkit-transition-delay: 3.6s;
-		-ms-transition-delay: 3.6s;
 		transition-delay: 3.6s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(26) .image img {
 		-moz-transition-delay: 3.75s;
 		-webkit-transition-delay: 3.75s;
-		-ms-transition-delay: 3.75s;
 		transition-delay: 3.75s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(27) .image img {
 		-moz-transition-delay: 3.9s;
 		-webkit-transition-delay: 3.9s;
-		-ms-transition-delay: 3.9s;
 		transition-delay: 3.9s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(28) .image img {
 		-moz-transition-delay: 4.05s;
 		-webkit-transition-delay: 4.05s;
-		-ms-transition-delay: 4.05s;
 		transition-delay: 4.05s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(29) .image img {
 		-moz-transition-delay: 4.2s;
 		-webkit-transition-delay: 4.2s;
-		-ms-transition-delay: 4.2s;
 		transition-delay: 4.2s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(30) .image img {
 		-moz-transition-delay: 4.35s;
 		-webkit-transition-delay: 4.35s;
-		-ms-transition-delay: 4.35s;
 		transition-delay: 4.35s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(31) .image img {
 		-moz-transition-delay: 4.5s;
 		-webkit-transition-delay: 4.5s;
-		-ms-transition-delay: 4.5s;
 		transition-delay: 4.5s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(32) .image img {
 		-moz-transition-delay: 4.65s;
 		-webkit-transition-delay: 4.65s;
-		-ms-transition-delay: 4.65s;
 		transition-delay: 4.65s;
 	}
 
 	.gallery.onload-fade-in article:nth-child(33) .image img {
 		-moz-transition-delay: 4.8s;
 		-webkit-transition-delay: 4.8s;
-		-ms-transition-delay: 4.8s;
 		transition-delay: 4.8s;
 	}
 
@@ -6368,242 +6066,207 @@ input::-moz-focus-inner {
 	.gallery.onscroll-fade-in article .image img {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 		-moz-transition-delay: 4.8s;
 		-webkit-transition-delay: 4.8s;
-		-ms-transition-delay: 4.8s;
 		transition-delay: 4.8s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(1) .image img {
 		-moz-transition-delay: 0s;
 		-webkit-transition-delay: 0s;
-		-ms-transition-delay: 0s;
 		transition-delay: 0s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(2) .image img {
 		-moz-transition-delay: 0.15s;
 		-webkit-transition-delay: 0.15s;
-		-ms-transition-delay: 0.15s;
 		transition-delay: 0.15s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(3) .image img {
 		-moz-transition-delay: 0.3s;
 		-webkit-transition-delay: 0.3s;
-		-ms-transition-delay: 0.3s;
 		transition-delay: 0.3s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(4) .image img {
 		-moz-transition-delay: 0.45s;
 		-webkit-transition-delay: 0.45s;
-		-ms-transition-delay: 0.45s;
 		transition-delay: 0.45s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(5) .image img {
 		-moz-transition-delay: 0.6s;
 		-webkit-transition-delay: 0.6s;
-		-ms-transition-delay: 0.6s;
 		transition-delay: 0.6s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(6) .image img {
 		-moz-transition-delay: 0.75s;
 		-webkit-transition-delay: 0.75s;
-		-ms-transition-delay: 0.75s;
 		transition-delay: 0.75s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(7) .image img {
 		-moz-transition-delay: 0.9s;
 		-webkit-transition-delay: 0.9s;
-		-ms-transition-delay: 0.9s;
 		transition-delay: 0.9s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(8) .image img {
 		-moz-transition-delay: 1.05s;
 		-webkit-transition-delay: 1.05s;
-		-ms-transition-delay: 1.05s;
 		transition-delay: 1.05s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(9) .image img {
 		-moz-transition-delay: 1.2s;
 		-webkit-transition-delay: 1.2s;
-		-ms-transition-delay: 1.2s;
 		transition-delay: 1.2s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(10) .image img {
 		-moz-transition-delay: 1.35s;
 		-webkit-transition-delay: 1.35s;
-		-ms-transition-delay: 1.35s;
 		transition-delay: 1.35s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(11) .image img {
 		-moz-transition-delay: 1.5s;
 		-webkit-transition-delay: 1.5s;
-		-ms-transition-delay: 1.5s;
 		transition-delay: 1.5s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(12) .image img {
 		-moz-transition-delay: 1.65s;
 		-webkit-transition-delay: 1.65s;
-		-ms-transition-delay: 1.65s;
 		transition-delay: 1.65s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(13) .image img {
 		-moz-transition-delay: 1.8s;
 		-webkit-transition-delay: 1.8s;
-		-ms-transition-delay: 1.8s;
 		transition-delay: 1.8s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(14) .image img {
 		-moz-transition-delay: 1.95s;
 		-webkit-transition-delay: 1.95s;
-		-ms-transition-delay: 1.95s;
 		transition-delay: 1.95s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(15) .image img {
 		-moz-transition-delay: 2.1s;
 		-webkit-transition-delay: 2.1s;
-		-ms-transition-delay: 2.1s;
 		transition-delay: 2.1s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(16) .image img {
 		-moz-transition-delay: 2.25s;
 		-webkit-transition-delay: 2.25s;
-		-ms-transition-delay: 2.25s;
 		transition-delay: 2.25s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(17) .image img {
 		-moz-transition-delay: 2.4s;
 		-webkit-transition-delay: 2.4s;
-		-ms-transition-delay: 2.4s;
 		transition-delay: 2.4s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(18) .image img {
 		-moz-transition-delay: 2.55s;
 		-webkit-transition-delay: 2.55s;
-		-ms-transition-delay: 2.55s;
 		transition-delay: 2.55s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(19) .image img {
 		-moz-transition-delay: 2.7s;
 		-webkit-transition-delay: 2.7s;
-		-ms-transition-delay: 2.7s;
 		transition-delay: 2.7s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(20) .image img {
 		-moz-transition-delay: 2.85s;
 		-webkit-transition-delay: 2.85s;
-		-ms-transition-delay: 2.85s;
 		transition-delay: 2.85s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(21) .image img {
 		-moz-transition-delay: 3s;
 		-webkit-transition-delay: 3s;
-		-ms-transition-delay: 3s;
 		transition-delay: 3s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(22) .image img {
 		-moz-transition-delay: 3.15s;
 		-webkit-transition-delay: 3.15s;
-		-ms-transition-delay: 3.15s;
 		transition-delay: 3.15s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(23) .image img {
 		-moz-transition-delay: 3.3s;
 		-webkit-transition-delay: 3.3s;
-		-ms-transition-delay: 3.3s;
 		transition-delay: 3.3s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(24) .image img {
 		-moz-transition-delay: 3.45s;
 		-webkit-transition-delay: 3.45s;
-		-ms-transition-delay: 3.45s;
 		transition-delay: 3.45s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(25) .image img {
 		-moz-transition-delay: 3.6s;
 		-webkit-transition-delay: 3.6s;
-		-ms-transition-delay: 3.6s;
 		transition-delay: 3.6s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(26) .image img {
 		-moz-transition-delay: 3.75s;
 		-webkit-transition-delay: 3.75s;
-		-ms-transition-delay: 3.75s;
 		transition-delay: 3.75s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(27) .image img {
 		-moz-transition-delay: 3.9s;
 		-webkit-transition-delay: 3.9s;
-		-ms-transition-delay: 3.9s;
 		transition-delay: 3.9s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(28) .image img {
 		-moz-transition-delay: 4.05s;
 		-webkit-transition-delay: 4.05s;
-		-ms-transition-delay: 4.05s;
 		transition-delay: 4.05s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(29) .image img {
 		-moz-transition-delay: 4.2s;
 		-webkit-transition-delay: 4.2s;
-		-ms-transition-delay: 4.2s;
 		transition-delay: 4.2s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(30) .image img {
 		-moz-transition-delay: 4.35s;
 		-webkit-transition-delay: 4.35s;
-		-ms-transition-delay: 4.35s;
 		transition-delay: 4.35s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(31) .image img {
 		-moz-transition-delay: 4.5s;
 		-webkit-transition-delay: 4.5s;
-		-ms-transition-delay: 4.5s;
 		transition-delay: 4.5s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(32) .image img {
 		-moz-transition-delay: 4.65s;
 		-webkit-transition-delay: 4.65s;
-		-ms-transition-delay: 4.65s;
 		transition-delay: 4.65s;
 	}
 
 	.gallery.onscroll-fade-in article:nth-child(33) .image img {
 		-moz-transition-delay: 4.8s;
 		-webkit-transition-delay: 4.8s;
-		-ms-transition-delay: 4.8s;
 		transition-delay: 4.8s;
 	}
 
@@ -6618,19 +6281,15 @@ input::-moz-focus-inner {
 		color: #ffffff;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-wrap: wrap;
 		-webkit-flex-wrap: wrap;
-		-ms-flex-wrap: wrap;
 		flex-wrap: wrap;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		position: relative;
 		width: 100%;
@@ -6732,16 +6391,13 @@ input::-moz-focus-inner {
 		.gallery.style1 > .inner {
 			-moz-align-items: inherit;
 			-webkit-align-items: inherit;
-			-ms-align-items: inherit;
 			align-items: inherit;
 			display: inherit;
 			-moz-flex-wrap: inherit;
 			-webkit-flex-wrap: inherit;
-			-ms-flex-wrap: inherit;
 			flex-wrap: inherit;
 			-moz-justify-content: inherit;
 			-webkit-justify-content: inherit;
-			-ms-justify-content: inherit;
 			justify-content: inherit;
 		}
 
@@ -6754,7 +6410,6 @@ input::-moz-focus-inner {
 			.gallery.style1 article .image {
 				-moz-transition: opacity 0.2s ease-in-out;
 				-webkit-transition: opacity 0.2s ease-in-out;
-				-ms-transition: opacity 0.2s ease-in-out;
 				transition: opacity 0.2s ease-in-out;
 				display: block;
 				width: 100%;
@@ -6803,24 +6458,19 @@ input::-moz-focus-inner {
 			.gallery.style1 article .caption {
 				-moz-align-items: center;
 				-webkit-align-items: center;
-				-ms-align-items: center;
 				align-items: center;
 				display: -moz-flex;
 				display: -webkit-flex;
-				display: -ms-flex;
 				display: flex;
 				-moz-flex-direction: column;
 				-webkit-flex-direction: column;
-				-ms-flex-direction: column;
 				flex-direction: column;
 				-moz-justify-content: center;
 				-webkit-justify-content: center;
-				-ms-justify-content: center;
 				justify-content: center;
 				pointer-events: none;
 				-moz-transition: opacity 0.2s ease-in-out;
 				-webkit-transition: opacity 0.2s ease-in-out;
-				-ms-transition: opacity 0.2s ease-in-out;
 				transition: opacity 0.2s ease-in-out;
 				position: absolute;
 				top: 0;
@@ -6987,7 +6637,6 @@ input::-moz-focus-inner {
 		color: #ffffff;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-webkit-overflow-scrolling: touch;
 		position: relative;
@@ -7086,7 +6735,6 @@ input::-moz-focus-inner {
 			text-decoration: none;
 			-moz-transition: opacity 0.2s ease-in-out;
 			-webkit-transition: opacity 0.2s ease-in-out;
-			-ms-transition: opacity 0.2s ease-in-out;
 			transition: opacity 0.2s ease-in-out;
 			position: absolute;
 			top: 0;
@@ -7156,11 +6804,9 @@ input::-moz-focus-inner {
 		.gallery.style2 article {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			display: block;
 			position: relative;
@@ -7184,24 +6830,19 @@ input::-moz-focus-inner {
 			.gallery.style2 article .caption {
 				-moz-align-items: center;
 				-webkit-align-items: center;
-				-ms-align-items: center;
 				align-items: center;
 				display: -moz-flex;
 				display: -webkit-flex;
-				display: -ms-flex;
 				display: flex;
 				-moz-flex-direction: column;
 				-webkit-flex-direction: column;
-				-ms-flex-direction: column;
 				flex-direction: column;
 				-moz-justify-content: center;
 				-webkit-justify-content: center;
-				-ms-justify-content: center;
 				justify-content: center;
 				pointer-events: none;
 				-moz-transition: opacity 0.2s ease-in-out;
 				-webkit-transition: opacity 0.2s ease-in-out;
-				-ms-transition: opacity 0.2s ease-in-out;
 				transition: opacity 0.2s ease-in-out;
 				position: absolute;
 				top: 0;
@@ -7307,14 +6948,12 @@ input::-moz-focus-inner {
 		0% {
 			-moz-transform: rotate(0deg);
 			-webkit-transform: rotate(0deg);
-			-ms-transform: rotate(0deg);
 			transform: rotate(0deg);
 		}
 
 		100% {
 			-moz-transform: rotate(360deg);
 			-webkit-transform: rotate(360deg);
-			-ms-transform: rotate(360deg);
 			transform: rotate(360deg);
 		}
 	}
@@ -7323,46 +6962,27 @@ input::-moz-focus-inner {
 		0% {
 			-moz-transform: rotate(0deg);
 			-webkit-transform: rotate(0deg);
-			-ms-transform: rotate(0deg);
 			transform: rotate(0deg);
 		}
 
 		100% {
 			-moz-transform: rotate(360deg);
 			-webkit-transform: rotate(360deg);
-			-ms-transform: rotate(360deg);
 			transform: rotate(360deg);
 		}
 	}
 
-	@-ms-keyframes gallery-modal-spinner {
-		0% {
-			-moz-transform: rotate(0deg);
-			-webkit-transform: rotate(0deg);
-			-ms-transform: rotate(0deg);
-			transform: rotate(0deg);
-		}
-
-		100% {
-			-moz-transform: rotate(360deg);
-			-webkit-transform: rotate(360deg);
-			-ms-transform: rotate(360deg);
-			transform: rotate(360deg);
-		}
-	}
 
 	@keyframes gallery-modal-spinner {
 		0% {
 			-moz-transform: rotate(0deg);
 			-webkit-transform: rotate(0deg);
-			-ms-transform: rotate(0deg);
 			transform: rotate(0deg);
 		}
 
 		100% {
 			-moz-transform: rotate(360deg);
 			-webkit-transform: rotate(360deg);
-			-ms-transform: rotate(360deg);
 			transform: rotate(360deg);
 		}
 	}
@@ -7370,24 +6990,19 @@ input::-moz-focus-inner {
 	.gallery.lightbox .modal {
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		pointer-events: none;
 		-moz-user-select: none;
 		-webkit-user-select: none;
-		-ms-user-select: none;
 		user-select: none;
 		-moz-transition: opacity 0.5s ease, visibility 0.5s, z-index 0.5s;
 		-webkit-transition: opacity 0.5s ease, visibility 0.5s, z-index 0.5s;
-		-ms-transition: opacity 0.5s ease, visibility 0.5s, z-index 0.5s;
 		transition: opacity 0.5s ease, visibility 0.5s, z-index 0.5s;
 		-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 		position: fixed;
@@ -7405,15 +7020,12 @@ input::-moz-focus-inner {
 		.gallery.lightbox .modal:before {
 			-moz-animation: gallery-modal-spinner 1s infinite linear;
 			-webkit-animation: gallery-modal-spinner 1s infinite linear;
-			-ms-animation: gallery-modal-spinner 1s infinite linear;
 			animation: gallery-modal-spinner 1s infinite linear;
 			-moz-transition: opacity 0.25s ease;
 			-webkit-transition: opacity 0.25s ease;
-			-ms-transition: opacity 0.25s ease;
 			transition: opacity 0.25s ease;
 			-moz-transition-delay: 0.5s;
 			-webkit-transition-delay: 0.5s;
-			-ms-transition-delay: 0.5s;
 			transition-delay: 0.5s;
 			content: '';
 			display: block;
@@ -7448,11 +7060,9 @@ input::-moz-focus-inner {
 		.gallery.lightbox .modal .inner {
 			-moz-transform: translateY(0.75rem);
 			-webkit-transform: translateY(0.75rem);
-			-ms-transform: translateY(0.75rem);
 			transform: translateY(0.75rem);
 			-moz-transition: opacity 0.25s ease, -moz-transform 0.25s ease;
 			-webkit-transition: opacity 0.25s ease, -webkit-transform 0.25s ease;
-			-ms-transition: opacity 0.25s ease, -ms-transform 0.25s ease;
 			transition: opacity 0.25s ease, transform 0.25s ease;
 			opacity: 0;
 		}
@@ -7478,11 +7088,9 @@ input::-moz-focus-inner {
 		.gallery.lightbox .modal.loaded .inner {
 			-moz-transform: translateY(0);
 			-webkit-transform: translateY(0);
-			-ms-transform: translateY(0);
 			transform: translateY(0);
 			-moz-transition: opacity 0.5s ease, -moz-transform 0.5s ease;
 			-webkit-transition: opacity 0.5s ease, -webkit-transform 0.5s ease;
-			-ms-transition: opacity 0.5s ease, -ms-transform 0.5s ease;
 			transition: opacity 0.5s ease, transform 0.5s ease;
 			opacity: 1;
 		}
@@ -7490,7 +7098,6 @@ input::-moz-focus-inner {
 		.gallery.lightbox .modal.loaded:before {
 			-moz-transition-delay: 0s;
 			-webkit-transition-delay: 0s;
-			-ms-transition-delay: 0s;
 			transition-delay: 0s;
 			opacity: 0;
 		}
@@ -7643,130 +7250,111 @@ input::-moz-focus-inner {
 	.items.onload-fade-in > * > .inner {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 		-moz-transition-delay: 2.4s;
 		-webkit-transition-delay: 2.4s;
-		-ms-transition-delay: 2.4s;
 		transition-delay: 2.4s;
 	}
 
 	.items.onload-fade-in > *:nth-child(1) > .inner {
 		-moz-transition-delay: 0s;
 		-webkit-transition-delay: 0s;
-		-ms-transition-delay: 0s;
 		transition-delay: 0s;
 	}
 
 	.items.onload-fade-in > *:nth-child(2) > .inner {
 		-moz-transition-delay: 0.15s;
 		-webkit-transition-delay: 0.15s;
-		-ms-transition-delay: 0.15s;
 		transition-delay: 0.15s;
 	}
 
 	.items.onload-fade-in > *:nth-child(3) > .inner {
 		-moz-transition-delay: 0.3s;
 		-webkit-transition-delay: 0.3s;
-		-ms-transition-delay: 0.3s;
 		transition-delay: 0.3s;
 	}
 
 	.items.onload-fade-in > *:nth-child(4) > .inner {
 		-moz-transition-delay: 0.45s;
 		-webkit-transition-delay: 0.45s;
-		-ms-transition-delay: 0.45s;
 		transition-delay: 0.45s;
 	}
 
 	.items.onload-fade-in > *:nth-child(5) > .inner {
 		-moz-transition-delay: 0.6s;
 		-webkit-transition-delay: 0.6s;
-		-ms-transition-delay: 0.6s;
 		transition-delay: 0.6s;
 	}
 
 	.items.onload-fade-in > *:nth-child(6) > .inner {
 		-moz-transition-delay: 0.75s;
 		-webkit-transition-delay: 0.75s;
-		-ms-transition-delay: 0.75s;
 		transition-delay: 0.75s;
 	}
 
 	.items.onload-fade-in > *:nth-child(7) > .inner {
 		-moz-transition-delay: 0.9s;
 		-webkit-transition-delay: 0.9s;
-		-ms-transition-delay: 0.9s;
 		transition-delay: 0.9s;
 	}
 
 	.items.onload-fade-in > *:nth-child(8) > .inner {
 		-moz-transition-delay: 1.05s;
 		-webkit-transition-delay: 1.05s;
-		-ms-transition-delay: 1.05s;
 		transition-delay: 1.05s;
 	}
 
 	.items.onload-fade-in > *:nth-child(9) > .inner {
 		-moz-transition-delay: 1.2s;
 		-webkit-transition-delay: 1.2s;
-		-ms-transition-delay: 1.2s;
 		transition-delay: 1.2s;
 	}
 
 	.items.onload-fade-in > *:nth-child(10) > .inner {
 		-moz-transition-delay: 1.35s;
 		-webkit-transition-delay: 1.35s;
-		-ms-transition-delay: 1.35s;
 		transition-delay: 1.35s;
 	}
 
 	.items.onload-fade-in > *:nth-child(11) > .inner {
 		-moz-transition-delay: 1.5s;
 		-webkit-transition-delay: 1.5s;
-		-ms-transition-delay: 1.5s;
 		transition-delay: 1.5s;
 	}
 
 	.items.onload-fade-in > *:nth-child(12) > .inner {
 		-moz-transition-delay: 1.65s;
 		-webkit-transition-delay: 1.65s;
-		-ms-transition-delay: 1.65s;
 		transition-delay: 1.65s;
 	}
 
 	.items.onload-fade-in > *:nth-child(13) > .inner {
 		-moz-transition-delay: 1.8s;
 		-webkit-transition-delay: 1.8s;
-		-ms-transition-delay: 1.8s;
 		transition-delay: 1.8s;
 	}
 
 	.items.onload-fade-in > *:nth-child(14) > .inner {
 		-moz-transition-delay: 1.95s;
 		-webkit-transition-delay: 1.95s;
-		-ms-transition-delay: 1.95s;
 		transition-delay: 1.95s;
 	}
 
 	.items.onload-fade-in > *:nth-child(15) > .inner {
 		-moz-transition-delay: 2.1s;
 		-webkit-transition-delay: 2.1s;
-		-ms-transition-delay: 2.1s;
 		transition-delay: 2.1s;
 	}
 
 	.items.onload-fade-in > *:nth-child(16) > .inner {
 		-moz-transition-delay: 2.25s;
 		-webkit-transition-delay: 2.25s;
-		-ms-transition-delay: 2.25s;
 		transition-delay: 2.25s;
 	}
 
 	.items.onload-fade-in > *:nth-child(17) > .inner {
 		-moz-transition-delay: 2.4s;
 		-webkit-transition-delay: 2.4s;
-		-ms-transition-delay: 2.4s;
 		transition-delay: 2.4s;
 	}
 
@@ -7777,130 +7365,111 @@ input::-moz-focus-inner {
 	.items.onscroll-fade-in > * > .inner {
 		-moz-transition: opacity 0.75s ease-in-out;
 		-webkit-transition: opacity 0.75s ease-in-out;
-		-ms-transition: opacity 0.75s ease-in-out;
 		transition: opacity 0.75s ease-in-out;
 		-moz-transition-delay: 2.4s;
 		-webkit-transition-delay: 2.4s;
-		-ms-transition-delay: 2.4s;
 		transition-delay: 2.4s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(1) > .inner {
 		-moz-transition-delay: 0s;
 		-webkit-transition-delay: 0s;
-		-ms-transition-delay: 0s;
 		transition-delay: 0s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(2) > .inner {
 		-moz-transition-delay: 0.15s;
 		-webkit-transition-delay: 0.15s;
-		-ms-transition-delay: 0.15s;
 		transition-delay: 0.15s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(3) > .inner {
 		-moz-transition-delay: 0.3s;
 		-webkit-transition-delay: 0.3s;
-		-ms-transition-delay: 0.3s;
 		transition-delay: 0.3s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(4) > .inner {
 		-moz-transition-delay: 0.45s;
 		-webkit-transition-delay: 0.45s;
-		-ms-transition-delay: 0.45s;
 		transition-delay: 0.45s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(5) > .inner {
 		-moz-transition-delay: 0.6s;
 		-webkit-transition-delay: 0.6s;
-		-ms-transition-delay: 0.6s;
 		transition-delay: 0.6s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(6) > .inner {
 		-moz-transition-delay: 0.75s;
 		-webkit-transition-delay: 0.75s;
-		-ms-transition-delay: 0.75s;
 		transition-delay: 0.75s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(7) > .inner {
 		-moz-transition-delay: 0.9s;
 		-webkit-transition-delay: 0.9s;
-		-ms-transition-delay: 0.9s;
 		transition-delay: 0.9s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(8) > .inner {
 		-moz-transition-delay: 1.05s;
 		-webkit-transition-delay: 1.05s;
-		-ms-transition-delay: 1.05s;
 		transition-delay: 1.05s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(9) > .inner {
 		-moz-transition-delay: 1.2s;
 		-webkit-transition-delay: 1.2s;
-		-ms-transition-delay: 1.2s;
 		transition-delay: 1.2s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(10) > .inner {
 		-moz-transition-delay: 1.35s;
 		-webkit-transition-delay: 1.35s;
-		-ms-transition-delay: 1.35s;
 		transition-delay: 1.35s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(11) > .inner {
 		-moz-transition-delay: 1.5s;
 		-webkit-transition-delay: 1.5s;
-		-ms-transition-delay: 1.5s;
 		transition-delay: 1.5s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(12) > .inner {
 		-moz-transition-delay: 1.65s;
 		-webkit-transition-delay: 1.65s;
-		-ms-transition-delay: 1.65s;
 		transition-delay: 1.65s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(13) > .inner {
 		-moz-transition-delay: 1.8s;
 		-webkit-transition-delay: 1.8s;
-		-ms-transition-delay: 1.8s;
 		transition-delay: 1.8s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(14) > .inner {
 		-moz-transition-delay: 1.95s;
 		-webkit-transition-delay: 1.95s;
-		-ms-transition-delay: 1.95s;
 		transition-delay: 1.95s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(15) > .inner {
 		-moz-transition-delay: 2.1s;
 		-webkit-transition-delay: 2.1s;
-		-ms-transition-delay: 2.1s;
 		transition-delay: 2.1s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(16) > .inner {
 		-moz-transition-delay: 2.25s;
 		-webkit-transition-delay: 2.25s;
-		-ms-transition-delay: 2.25s;
 		transition-delay: 2.25s;
 	}
 
 	.items.onscroll-fade-in > *:nth-child(17) > .inner {
 		-moz-transition-delay: 2.4s;
 		-webkit-transition-delay: 2.4s;
-		-ms-transition-delay: 2.4s;
 		transition-delay: 2.4s;
 	}
 
@@ -7913,15 +7482,12 @@ input::-moz-focus-inner {
 	.items.style1 {
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-wrap: wrap;
 		-webkit-flex-wrap: wrap;
-		-ms-flex-wrap: wrap;
 		flex-wrap: wrap;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		margin: 3rem 0;
 		position: relative;
@@ -7930,11 +7496,9 @@ input::-moz-focus-inner {
 		.items.style1 > * {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			border-style: solid;
 			border-left-width: 1px;
@@ -8140,15 +7704,12 @@ input::-moz-focus-inner {
 	.items.style2 {
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-wrap: wrap;
 		-webkit-flex-wrap: wrap;
-		-ms-flex-wrap: wrap;
 		flex-wrap: wrap;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		margin: 3rem 0;
 		position: relative;
@@ -8159,11 +7720,9 @@ input::-moz-focus-inner {
 		.items.style2 > * {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			border-style: solid;
 			border-left-width: 1px;
@@ -8352,15 +7911,12 @@ input::-moz-focus-inner {
 	.items.style3 {
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-wrap: wrap;
 		-webkit-flex-wrap: wrap;
-		-ms-flex-wrap: wrap;
 		flex-wrap: wrap;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content: center;
 		justify-content: center;
 		margin: 3rem 0;
 		position: relative;
@@ -8369,11 +7925,9 @@ input::-moz-focus-inner {
 		.items.style3 > * {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 		}
 
@@ -8477,7 +8031,6 @@ input::-moz-focus-inner {
 		padding: 3rem 0 1rem 0 ;
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		border-top: solid 1px;
 	}
@@ -8485,11 +8038,9 @@ input::-moz-focus-inner {
 		.index > * > header {
 			-moz-flex-grow: 0;
 			-webkit-flex-grow: 0;
-			-ms-flex-grow: 0;
 			flex-grow: 0;
 			-moz-flex-shrink: 0;
 			-webkit-flex-shrink: 0;
-			-ms-flex-shrink: 0;
 			flex-shrink: 0;
 			width: 15rem;
 		}
@@ -8497,11 +8048,9 @@ input::-moz-focus-inner {
 		.index > * > .content {
 			-moz-flex-grow: 1;
 			-webkit-flex-grow: 1;
-			-ms-flex-grow: 1;
 			flex-grow: 1;
 			-moz-flex-shrink: 1;
 			-webkit-flex-shrink: 1;
-			-ms-flex-shrink: 1;
 			flex-shrink: 1;
 		}
 
@@ -8530,7 +8079,6 @@ input::-moz-focus-inner {
 		.index > * {
 			-moz-flex-direction: column;
 			-webkit-flex-direction: column;
-			-ms-flex-direction: column;
 			flex-direction: column;
 		}
 
@@ -8565,15 +8113,12 @@ input::-moz-focus-inner {
 	.ratings-container {
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		-moz-flex-wrap: wrap;
 		-webkit-flex-wrap: wrap;
-		-ms-flex-wrap: wrap;
 		flex-wrap: wrap;
 		-moz-justify-content: space-between;
 		-webkit-justify-content: space-between;
-		-ms-justify-content: space-between;
 		justify-content: space-between;
 		row-gap:1.5rem;
 		column-gap:1rem;
@@ -8582,13 +8127,11 @@ input::-moz-focus-inner {
 	.ratings-container > .ratings {
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display: flex;
 		width:45%;
 		min-width:260px;
 		-moz-justify-content: space-between;
 		-webkit-justify-content: space-between;
-		-ms-justify-content: space-between;
 		justify-content: space-between;
 		align-items: center;
 	}
@@ -8599,27 +8142,21 @@ input::-moz-focus-inner {
 	.partners {
 		display: -moz-flex;
 		display: -webkit-flex;
-		display: -ms-flex;
 		display:flex;
 		-moz-flex-wrap: nowrap;
 		-webkit-flex-wrap: nowrap;
-		-ms-flex-wrap: nowrap;
 		flex-wrap: nowrap;
 		-moz-justify-content: center;
 		-webkit-justify-content: center;
-		-ms-justify-content:center;
 		justify-content: center;
 		-moz-align-items: center;
 		-webkit-align-items: center;
-		-ms-align-items: center;
 		align-items: center;
 		-moz-flex-grow: 0;
 		-webkit-flex-grow: 0;
-		-ms-flex-grow: 0;
 		flex-grow: 0;
 		-moz-flex-shrink: 0;
 		-webkit-flex-shrink: 0;
-		-ms-flex-shrink: 0;
 		flex-shrink: 0;
 		margin: 3rem 0;
 	}
@@ -8632,11 +8169,9 @@ input::-moz-focus-inner {
 		.ratings-container > .partners {
 			display: -moz-flex;
 			display: -webkit-flex;
-			display: -ms-flex;
 			display:flex;
 			-moz-justify-content: flex-end;
 			-webkit-justify-content: flex-end;
-			-ms-justify-content: flex-end;
 			justify-content: flex-end;
 			margin: 0;
 		}
@@ -8675,7 +8210,6 @@ input::-moz-focus-inner {
 			flex-wrap: wrap;
 			-moz-align-items: flex-start;
 			-webkit-align-items: flex-start;
-			-ms-align-items: flex-start;
 			align-items: flex-start;  /* fixes safari image stretching */ 
 		}
 		.ratings-container > .partners > a > img {
@@ -8868,9 +8402,6 @@ input::-moz-focus-inner {
 				color: #ffffff !important;
 			}
 
-			#wrapper > .invert :-ms-input-placeholder {
-				color: #ffffff !important;
-			}
 
 			#wrapper > .invert .icon.style2:before {
 				box-shadow: inset 0 0 0 1px white;
@@ -9049,3 +8580,22 @@ input::-moz-focus-inner {
 			#wrapper.divided > .invert:first-child {
 				box-shadow: none !important;
 			}
+
+/* Inlined from video.css */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%;
+    padding-top: 30px; height: 0; overflow: hidden;
+    }
+ 
+    .video-container iframe,
+    .video-container object,
+    .video-container video,
+    .video-container embed {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    }
+/* https://avexdesigns.com/responsive-youtube-embed/ */
