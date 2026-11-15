@@ -3,6 +3,11 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/canvg/3.0.0/canvg.min.js"></script>
 */
+function getIsMetric(name = 'units') {
+    const checked = document.querySelector('input[type=radio][name="' + name + '"]:checked');
+    return checked ? checked.value === '1' : false;
+}
+
 function exportToPDFCircle(diameterInput) {
     const { jsPDF } = window.jspdf;
     const inchesToPixels = 300; // 300 ppi resolution

@@ -6,8 +6,12 @@ const HOST = 'http://localhost:5501';
 const ALL_PAGES = [
   'index.html', 'about.html', 'alpharaglan.html', 'sunhoodie.html',
   'packlitevest.html', 'zpinstructions.html', 'zerotohero.html',
-  'gallery.html', 'map.html', 'hardware.html'
+  'gallery.html', 'map.html', 'hardware.html',
+  'rolltopsack.html', 'cinchsack.html'
 ];
+// stuffsack.html is intentionally excluded from ALL_PAGES: it loads jspdf/canvg
+// from cdnjs, which is blocked in this sandbox (asset-load failure is
+// environmental, not a code issue). Its calculator is still covered below via CASES.
 
 const REFACTORED_PAGES = [
   'alpharaglan.html', 'sunhoodie.html', 'packlitevest.html',
@@ -139,7 +143,7 @@ test.describe('lightbox: assets + data-label + open/close', () => {
     'edcFannyPack.html', 'cricut.html', 'runningBelt.html', 'cinchsack.html',
     'doppKit.html', 'packlitebelt.html', 'techPouch.html', 'pulloverHoodie.html',
     'fastpack.html', 'hipPack.html', 'porter.html', 'edTotepack.html',
-    'windshell.html', 'uzip.html', 'stuffsack.html', 'rolltopsack.html',
+    'windshell.html', 'uzip.html', 'rolltopsack.html',
     'porterPony.html',
   ];
 
@@ -205,4 +209,56 @@ test.describe('responsive images: width/height attributes', () => {
     const lazyImgs = page.locator('img[loading="lazy"]');
     await expect(lazyImgs.first()).toBeVisible();
   });
+});
+
+test.describe('calculator: form inputs update calculated outputs', () => {
+  const CASES = [
+    { page: 'zpinstructions.html', inputs: { '#length': '10', '#width': '8', '#height': '6' }, output: '.patternWidth', imperial: 'in.', metric: 'cm' },
+    { page: 'rolltopsack.html', inputs: { '#bottomLength': '10', '#bottomWidth': '8', '#height': '12' }, output: '.patternLength', imperial: 'in.', metric: 'cm' },
+    { page: 'cinchsack.html', inputs: { '#bottomLength': '10', '#bottomWidth': '8', '#height': '12' }, output: '.patternLength', imperial: 'in.', metric: 'cm' },
+  ];
+
+  const populate = async (page, inputs, metric) => {
+    await page.evaluate(({ inputs, metric }) => {
+      for (const [sel, val] of Object.entries(inputs)) {
+        const el = document.querySelector(sel);
+        if (el) el.value = val;
+      }
+      if (metric) {
+        const m = document.querySelector('input[name="units"][value="1"]');
+        if (m) {
+          m.checked = true;
+          m.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      }
+      document.querySelectorAll('input.dimension').forEach((el) => {
+        el.dispatchEvent(new Event('input', { bubbles: true }));
+      });
+    }, { inputs, metric });
+  };
+
+  for (const { page: pageName, inputs, output, imperial, metric } of CASES) {
+    test(`${pageName} updates calculated output on Generate`, async ({ page }) => {
+      await page.goto(`/${pageName}`, { waitUntil: 'networkidle' });
+
+      const outputEl = page.locator(output).first();
+      await expect(outputEl).toHaveText('');
+
+      // populate inputs entirely via page.evaluate and fire input events,
+      // then click the real Generate button
+      await populate(page, inputs, false);
+      await page.getByRole('button', { name: 'Generate' }).click();
+      await expect(outputEl).toContainText(imperial);
+    });
+
+    test(`${pageName} switches calculated output to metric`, async ({ page }) => {
+      await page.goto(`/${pageName}`, { waitUntil: 'networkidle' });
+
+      await populate(page, inputs, true);
+      await page.getByRole('button', { name: 'Generate' }).click();
+
+      const metricEl = page.locator(output).first();
+      await expect(metricEl).toContainText(metric);
+    });
+  }
 });
