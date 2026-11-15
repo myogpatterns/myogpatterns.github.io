@@ -8,17 +8,21 @@
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="manifest" href="images/site.webmanifest">
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light">
     <meta name="description" content="Sew the Oversized Anorak: a heritage-style jacket sewing pattern for casual adventures, travel, and active comfort, with step-by-step instructions for beginners and experienced sewists.">
     <link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/components/theme.css" />
+		<link rel="stylesheet" href="assets/css/components/header.css" />
+		<link rel="stylesheet" href="assets/css/components/nav.css" />
+		<link rel="stylesheet" href="assets/css/components/footer.css" />
     <noscript>
         <link rel="stylesheet" href="assets/css/noscript.css" />
     </noscript>
-    <script defer src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
-    <script defer src="assets/js/colorswitcher.js"></script>
-    <script defer src="assets/js/header.js" type="text/javascript"></script>
-    <script defer src="assets/js/nav.js" type="text/javascript"></script>
-    <script defer src="assets/js/footer.js" type="text/javascript"></script>
+		<script defer src="assets/js/components/header.js" type="text/javascript"></script>
+		<script defer src="assets/js/components/nav.js" type="text/javascript"></script>
+		<script defer src="assets/js/components/footer.js" type="text/javascript"></script>
+
     <!-- Global site tag (gtag.js) - Google Analytics GA4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WP4C42S5VW"></script>
     <script>
@@ -32,6 +36,7 @@
 </head>
 
 <body class="is-preload">
+		<a href="#main" class="skip-link">Skip to main content</a>
     <div id="main"> <!-- Build Article -->
         <div id="wrapper" class="divided">
 
@@ -351,13 +356,6 @@
                 <!-- Footer -->
                 <footer-template></footer-template>
 
-                <script defer src="assets/js/jquery.scrollex.min.js"></script>
-                <script defer src="assets/js/jquery.scrolly.min.js"></script>
-                <script defer src="assets/js/jquery.poptrox.min.js"></script>
-                <script defer src="assets/js/browser.min.js"></script>
-                <script defer src="assets/js/breakpoints.min.js"></script>
-                <script defer src="assets/js/util.js"></script>
-                <script defer src="assets/js/main.js"></script>
                 <script defer>
                     window.addEventListener('load', function () {
                         const pgtitle = document.location.href.match(/[^\/]+$/)[0]; // get page name e.g. map.html
@@ -370,7 +368,14 @@
                     }, false);
                 </script>
                 <!-- MYOG Pattern Scripts -->
-                <script defer src="assets/js/build_gallery.js"></script>
+	<script defer>
+		window.addEventListener('load', function() {
+			window.setTimeout(function() {
+				document.body.classList.remove('is-preload');
+			}, 100);
+		});
+	</script>
+	<script defer src="assets/js/components/lightbox.js" type="text/javascript"></script>
 </body>
 <!--
         Story by HTML5 UP
