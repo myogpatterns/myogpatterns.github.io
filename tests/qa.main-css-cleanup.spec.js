@@ -47,4 +47,35 @@ test.describe('main.css cleanup QA', () => {
       ));
     expect(videoImport).toBe(false);
   });
+
+  test('partner grid renders on index.html (desktop + mobile)', async ({
+    page,
+  }) => {
+    await page.goto('/index.html');
+
+    // 4 partner rows present
+    const rows = page.locator('.partner-row');
+    await expect(rows).toHaveCount(4);
+
+    // Each row has logo + text cells
+    for (const row of await rows.all()) {
+      await expect(row.locator('.partner-logo')).toHaveCount(1);
+      await expect(row.locator('.partner-text')).toHaveCount(1);
+    }
+
+    // Desktop: 2-column grid (logo auto, text fills rest)
+    const desktopCols = await page.evaluate(() =>
+      getComputedStyle(document.querySelector('.partner-row'))
+        .gridTemplateColumns.split(' ').length,
+    );
+    expect(desktopCols).toBe(2);
+
+    // Mobile: stacked single column
+    await page.setViewportSize({ width: 375, height: 667 });
+    const mobileCols = await page.evaluate(() =>
+      getComputedStyle(document.querySelector('.partner-row'))
+        .gridTemplateColumns.split(' ').length,
+    );
+    expect(mobileCols).toBe(1);
+  });
 });
