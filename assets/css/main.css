@@ -193,7 +193,7 @@ input::-moz-focus-inner {
 		p.disclosure {
 			border:1px solid gray; 
 			padding: .2rem;
-			color: gray; 
+			color: #595959; 
 			font-size:0.7rem; 
 			text-transform:uppercase;
 		}
