@@ -33,7 +33,7 @@
 - Issues are tickets to revisit or fix later; they can be worked in isolation or together if they relate.
 
 # QA Tooling — Playwright
-- `npx playwright test` runs first-order browser QA against `http://localhost:5501` (your VS Code Live Server). Keep Live Server running on port 5501 before running.
+- `npx playwright test` runs first-order browser QA against `http://localhost:5501`. VS Code Live Server is assumed to be running on port 5501. Do NOT poll port 5501 (e.g. `lsof -i :5501`) and do NOT attempt to start python live-server or a node web service — just run `npx playwright test`.
 - Config: `playwright.config.js` (Chromium, baseURL `http://localhost:5501`). Tests live in `tests/qa.spec.js`.
 - What it checks: every page returns 200 with zero console errors and zero failed CSS/JS assets; jQuery presence per page; landmarks (skip-link, main) on refactored pages; axe critical/serious violations reported per page; lightbox open/Esc-close; nav toggle open/close.
 - `package.json` scripts: `npm run qa` (if added) or `npx playwright test`. Screenshots save to `test-results/` on failure.
