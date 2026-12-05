@@ -1,5 +1,9 @@
 # LearnMYOG — Modern Web Audit & Modernization Report
 
+> **STATUS: SUPERSEDED** — This audit report has been captured as issues in `.agents/issues/` (001–009) and is no longer the source of truth for remaining work. Do not use it to plan new tasks; consult `.agents/issues/` instead. Relocated from the site root to `.agents/superseded/` so it does not compete with future plans.
+
+---
+
 **Site:** LearnMYOG (myogpatterns.github.io) — DIY sewing patterns & tutorials for outdoor gear  
 **Audited:** `index.html`, `alphaRaglan.html`, `sunhoodie.html`, `zpinstructions.html`, `packlitevest.html`, `zerotohero.html`, `assets/css/main.css`, `assets/js/*.js`  
 **Template origin:** "Story" by HTML5 UP (html5up.net)  
