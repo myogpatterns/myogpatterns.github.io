@@ -7,11 +7,11 @@ dialog.lightbox {
     max-height: 92vh;
     overflow: auto;
     box-shadow: 0 0 2.5rem rgba(0, 0, 0, 0.6);
-    background: #000;
+    background: var(--color-soft-white);
 }
 
 dialog.lightbox::backdrop {
-    background: rgba(0, 0, 0, 0.85);
+    background: rgba(0, 0, 0, 0.7);
 }
 
 dialog.lightbox .lightbox-content {
@@ -22,8 +22,8 @@ dialog.lightbox .lightbox-content {
     gap: 1rem;
     padding: 1.5rem;
     min-width: 200px;
-    background: #000;
-    color: #fff;
+    /* background: var(--color-silver-bullet); */
+    color: var(--color-brand);
 }
 
 dialog.lightbox .lightbox-img {
@@ -38,26 +38,8 @@ dialog.lightbox .lightbox-caption {
     max-width: 90vw;
     word-break: break-word;
     text-align: center;
-    color: #ccc;
+    color: var(--color-brand-dark);
     margin: 0;
-}
-
-dialog.lightbox .lightbox-close {
-    position: absolute;
-    top: 0.75rem;
-    right: 1rem;
-    background: transparent;
-    border: none;
-    color: #fff;
-    font-size: 1.5rem;
-    line-height: 1;
-    cursor: pointer;
-    padding: 0.5rem;
-    opacity: 0.7;
-}
-
-dialog.lightbox .lightbox-close:hover {
-    opacity: 1;
 }
 
 dialog.lightbox .lightbox-prev,
@@ -65,14 +47,18 @@ dialog.lightbox .lightbox-next {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    background: rgba(0, 0, 0, 0.4);
-    border: none;
-    color: #fff;
-    font-size: 2rem;
+    background: transparent;
+    border: 2px solid var(--color-brand);
+    border-radius: 2rem;
+    color: var(--color-brand);
+    font-size: 1.5rem;
     line-height: 1;
     cursor: pointer;
-    padding: 0.75rem 1rem;
-    opacity: 0.5;
+    padding: 0.3rem 0.55rem;
+    opacity: 0.6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 dialog.lightbox .lightbox-prev {
@@ -85,6 +71,5 @@ dialog.lightbox .lightbox-next {
 
 dialog.lightbox .lightbox-prev:hover,
 dialog.lightbox .lightbox-next:hover {
-    opacity: 1;
-    background: rgba(0, 0, 0, 0.7);
+    opacity: 0.9;
 }

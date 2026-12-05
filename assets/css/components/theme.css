@@ -21,6 +21,7 @@
   --color-blue-wave: #375466;
   --color-avocado: #696f31;
   --color-bronze: #936621;
+  --color-soft-white: #e6e4eb;
 
   /* Semantic component colors (configurable per component) */
   --color-nav: var(--color-viridian-green);

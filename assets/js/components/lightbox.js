@@ -14,7 +14,6 @@
       d.id = id;
       d.className = 'lightbox';
       d.innerHTML =
-        '<button class="lightbox-close" aria-label="Close lightbox">×</button>' +
         '<div class="lightbox-content">' +
         '<button class="lightbox-prev" aria-label="Previous image">‹</button>' +
         '<img class="lightbox-img" src="" alt="">' +
@@ -23,9 +22,6 @@
         '</div>';
       document.body.appendChild(d);
     }
-
-    var closeBtn = d.querySelector('.lightbox-close');
-    closeBtn.addEventListener('click', function() { d.close(); });
 
     var prevBtn = d.querySelector('.lightbox-prev');
     var nextBtn = d.querySelector('.lightbox-next');
