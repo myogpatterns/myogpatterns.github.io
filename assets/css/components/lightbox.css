@@ -26,12 +26,30 @@ dialog.lightbox .lightbox-content {
     color: var(--color-brand);
 }
 
+dialog.lightbox .lightbox-media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: visible;
+    width: 85%;
+}
+
 dialog.lightbox .lightbox-img {
     max-width: 100%;
-    max-height: 70vh;
+    max-height: 85vh;
+    height: auto;
     object-fit: contain;
     display: block;
     margin: 0 auto;
+    border: 0;
+}
+
+dialog.lightbox .lightbox-media iframe {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border: 0;
 }
 
 dialog.lightbox .lightbox-caption {
