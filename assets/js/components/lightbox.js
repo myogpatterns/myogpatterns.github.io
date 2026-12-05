@@ -78,7 +78,7 @@
       iframe.style.display = 'block';
       iframe.style.width = '100%';
       iframe.style.height = 'auto';
-      iframe.style.maxHeight = '85vh';
+      iframe.style.maxHeight = '75vh';
       iframe.style.aspectRatio = size.w + ' / ' + size.h;
       iframe.style.border = '0';
       iframe.style.margin = '0 auto';
