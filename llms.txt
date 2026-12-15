@@ -22,6 +22,7 @@ LearnMYOG (learnmyog.com) is a free resource for DIY outdoor gear makers. It pub
 - /chonkySling.html — LearnMYOG Chonky Sling
 - /cinchsack.html — LearnMYOG Cinch Sack
 - /cricut.html — LearnMYOG Digital Cutting
+- /crossfoldDuffle.html — LearnMYOG Crossfold Duffle
 - /dias.html — LearnMYOG DIAS
 - /doppKit.html — LearnMYOG Dopp Kit
 - /edcFannyPack.html — Free Fanny Pack Sewing Pattern for Everyday Carry | LearnMYOG
